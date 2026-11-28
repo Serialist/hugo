@@ -9,12 +9,7 @@ ShowBreadCrumbs: false
 ## 个人简介
 
 - **姓名**：宋佳运
-- **学院**：运输工程学院
 - **专业**：交通运输
-- **班级**：2024340203
-- **学号**：2024904022
-- **课程**：《Linux基础及应用》
-- **GitHub**：[https://github.com/Serialist](https://github.com/Serialist)
 
 ![个人照片](avatar.png)
 

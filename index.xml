@@ -10,4 +10,1007 @@
 &lt;/ul&gt;
 &lt;p&gt;&lt;img alt="个人照片" loading="lazy" src="https://www.serialist.top/hugo/about/avatar.png"&gt;&lt;/p&gt;
 &lt;h2 id="关于本站"&gt;关于本站&lt;/h2&gt;
-&lt;p&gt;本博客基于 &lt;strong&gt;Hugo&lt;/strong&gt; 静态网站生成器与 &lt;strong&gt;PaperMod&lt;/strong&gt; 主题搭建，并托管于 &lt;strong&gt;GitHub Pages&lt;/strong&gt;。主要记录《Linux基础及应用》课程的学习笔记、实验操作总结以及开发实践。&lt;/p&gt;</description></item><item><title>Linux 用户管理与进程控制笔记</title><link>https://www.serialist.top/hugo/posts/user-and-process-management/</link><pubDate>Sat, 28 Nov 2026 09:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/user-and-process-management/</guid><description>梳理 Linux 用户切换与创建命令（su、useradd）、进程状态查看（ps、top）以及使用 kill/pkill 发送信号终止进程的常用操作。</description></item><item><title>Linux 管道、重定向与归档压缩常用命令</title><link>https://www.serialist.top/hugo/posts/pipes-redirection-and-tar/</link><pubDate>Thu, 26 Nov 2026 16:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/pipes-redirection-and-tar/</guid><description>介绍 Linux 标准输入/输出/错误流、重定向符、管道符 | 的组合用法，以及 tar 打包压缩与 df/du 磁盘查看命令。</description></item><item><title>Vim 编辑器与 Linux 文件权限管理实践</title><link>https://www.serialist.top/hugo/posts/vim-and-file-permissions/</link><pubDate>Mon, 23 Nov 2026 14:30:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/vim-and-file-permissions/</guid><description>总结 Vim 编辑器的三种核心工作模式，以及使用 ls -l、chmod、chown 等命令进行文件属性与权限管理的实验记录。</description></item><item><title>Linux 系统概况与主流目录结构解析</title><link>https://www.serialist.top/hugo/posts/linux-overview-and-directories/</link><pubDate>Fri, 20 Nov 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/linux-overview-and-directories/</guid><description>梳理 Linux 操作系统的核心特性、内核功能、常见发行版以及 FHS 标准下的根目录结构与路径表示方法。</description></item></channel></rss>
+&lt;p&gt;本博客基于 &lt;strong&gt;Hugo&lt;/strong&gt; 静态网站生成器与 &lt;strong&gt;PaperMod&lt;/strong&gt; 主题搭建，并托管于 &lt;strong&gt;GitHub Pages&lt;/strong&gt;。主要记录《Linux基础及应用》课程的学习笔记、实验操作总结以及开发实践。&lt;/p&gt;</description></item><item><title>深圳八月夏</title><link>https://www.serialist.top/hugo/posts/04db06ca/</link><pubDate>Tue, 20 Oct 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/04db06ca/</guid><description>&lt;h1 id="深圳八月夏"&gt;深圳八月夏&lt;/h1&gt;
+&lt;p&gt;&lt;del&gt;是的我在10月底发8月的内容&lt;/del&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;深圳湾体育中心春茧体育馆，骑10分钟自行车就能到海边。春茧很大很漂亮，来到这里有一种近乎朝圣的情绪，难以用言语表达。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260801_110902" loading="lazy" src="./assets/IMG_20260801_110902.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260809_114717" loading="lazy" src="./assets/IMG_20260809_114717.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260802_121943" loading="lazy" src="./assets/IMG_20260802_121943.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260809_030422" loading="lazy" src="./assets/IMG_20260809_030422.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;八月是难以找到的梦，梦醒怅然若失。&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;深圳的八月带着南方海边城市的湿热，但并不难以接受，比长沙的闷热潮湿好一点。&lt;/p&gt;
+&lt;p&gt;深圳确实是大城市。高楼大厦似乎有一种疏离感，密集又有些空旷，一个人会有些惶然无措。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260802_205304" loading="lazy" src="./assets/IMG_20260802_205304.jpg"&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;回家时第一次一个人坐飞机。飞机好大。飞机票好贵。飞机餐没吃饱。&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;参加了青工会，茶歇也好吃，晚宴也好吃~~，学术蝗虫~~&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260810_170837" loading="lazy" src="./assets/IMG_20260810_170837.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;参加了RM2027亮点发布会，参观了天空之城，中午依旧学术蝗虫，披萨好吃。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260811_122222" loading="lazy" src="./assets/IMG_20260811_122222.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260811_112919" loading="lazy" src="./assets/IMG_20260811_112919.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260811_110500" loading="lazy" src="./assets/IMG_20260811_110500.jpg"&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;据说这颗树180w，大概有风水作用（）&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;img alt="IMG_20260811_150953" loading="lazy" src="./assets/IMG_20260811_150953.jpg"&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;深圳湾海岸有很长的绿道，非常方便骑车。西北岸就是南山区，春茧就在最里的位置。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260809_031731" loading="lazy" src="./assets/IMG_20260809_031731.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;深圳湾大桥在海中点下一串，静静地包裹了的海的夜晚。海水很浅，没有金色的沙滩，都是石头。水打在石头上，簌簌地把风送过沿海的树的叶，却显得更安静了。绿道上时不时会走过几个路人。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260809_033135" loading="lazy" src="./assets/IMG_20260809_033135.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;东边是福田区，同样高楼耸立着的。再南边似乎是香港。福田区的海岸是一片红树林。在海岸遇到了骑自行车巡逻的武警和哨塔，应该是防止偷渡。这个位置可以看到整个海面。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260809_033654" loading="lazy" src="./assets/IMG_20260809_033654.jpg"&gt;&lt;/p&gt;
+&lt;img src="./assets/IMG_20260809_044245.jpg" alt="IMG_20260809_044245" style="zoom: 15%;" /&gt;
+&lt;p&gt;路过了深圳大学香港医院和国家会展中心，国家会展中心有江泽民主席题字。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260809_050155" loading="lazy" src="./assets/IMG_20260809_050155.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260809_053426" loading="lazy" src="./assets/IMG_20260809_053426.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;凌晨吃了肠粉，可惜似乎可能不是很不正宗？&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260809_060755" loading="lazy" src="./assets/IMG_20260809_060755.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;del&gt;啊啊啊晚上在海岸一个人骑车到凌晨好青春啊啊啊啊。&lt;/del&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;大学生活的一半在RM中结束了。其实想说点什么，却言语匮乏、难以表怀。&lt;/p&gt;
+&lt;p&gt;我写不出那些异彩纷呈的文字，也没有太多富有哲理的论述。真意难名，欲辩忘言。人们总说触景生情，所以我放了好多照片。&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;2026-10-20T21:45:06&lt;/p&gt;</description></item><item><title>c 与 cpp 混合编译</title><link>https://www.serialist.top/hugo/posts/fbeca571/</link><pubDate>Thu, 09 Jul 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/fbeca571/</guid><description>&lt;h1 id="c-与-cpp-混合编译"&gt;c 与 cpp 混合编译&lt;/h1&gt;
+&lt;h2 id="为什么不能直接编译"&gt;为什么不能直接编译&lt;/h2&gt;
+&lt;p&gt;必然不行，问题出现在编译的链接环节。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;cpp 中有 c 没有的语法，如类、模板等等&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;cpp 有&lt;strong&gt;名字粉碎&lt;/strong&gt;（name mangling）机制，和 c 编译器生成符号不同，这会导致链接（link）过程中出现 &lt;code&gt;undefined symbol&lt;/code&gt; 等错误&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;如 &lt;code&gt;void foo(int);&lt;/code&gt;，会被 cpp 编译成类似 &lt;code&gt;_Z4fooi&lt;/code&gt; 的名字&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;而 c 语言编译 &lt;code&gt;void foo(int);&lt;/code&gt; 后函数名还是 &lt;code&gt;foo&lt;/code&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="怎么办"&gt;怎么办&lt;/h2&gt;
+&lt;p&gt;用 &lt;code&gt;.hpp&lt;/code&gt; 文件定义 cpp 语言，而 &lt;code&gt;.h&lt;/code&gt; 需要适配 c，这样可以分开表示&lt;/p&gt;
+&lt;p&gt;在声明或 &lt;code&gt;.h&lt;/code&gt; 中用 &lt;code&gt;extern &amp;quot;C&amp;quot;&lt;/code&gt; 来转化所有需要通用的接口。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;extern &amp;quot;C&amp;quot;&lt;/code&gt; 用法：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;注意这个 &lt;code&gt;&amp;quot;C&amp;quot;&lt;/code&gt; 是大写的 C&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;单行语句写法：&lt;code&gt;extern &amp;quot;C&amp;quot; void foo(int a);&lt;/code&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;多行写法（一般写在 .h 中）：&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#ifdef __cplusplus
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;extern&lt;/span&gt; &lt;span style="color:#e6db74"&gt;&amp;#34;C&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;{
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#endif
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;/* 你的头文件声明代码 */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#ifdef __cplusplus
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#endif
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;如果是你想让 C 语言的 .h 文件能在 C++ 中使用，你需要用在这个头文件中用 &lt;code&gt;extern &amp;quot;C&amp;quot;&lt;/code&gt; 把整个代码都括起开，这样 &lt;code&gt;.cpp&lt;/code&gt; 文件在 include 这个头文件时就可以把他识别成 C 代码。&lt;/p&gt;</description></item><item><title>constexpr 和 inline</title><link>https://www.serialist.top/hugo/posts/32200a32/</link><pubDate>Thu, 09 Jul 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/32200a32/</guid><description>&lt;h1 id="constexpr-和-inline"&gt;constexpr 和 inline&lt;/h1&gt;
+&lt;h2 id="inline"&gt;inline&lt;/h2&gt;
+&lt;p&gt;inline作用有二：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;链接可重复（首要）：允许函数定义多次，但会合并为一个，避免重定义&lt;/li&gt;
+&lt;li&gt;内联展开提示（次要）：建议编译器内联展开，也就是直接把函数嵌入到调用处&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;inline使用场景：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;可重复实现：实现在h，hpp的函数，如果类方法，或直接写进去的函数&lt;/p&gt;
+&lt;p&gt;（实现在hpp的类里的函数，默认带inline）&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c++" data-lang="c++"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;/// @file foo.hpp
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#pragma once
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;class&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;Foo&lt;/span&gt;{
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; x;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#75715e"&gt;// 这个构造函数默认inline
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; Foo(&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; x){
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;this&lt;/span&gt;&lt;span style="color:#f92672"&gt;-&amp;gt;&lt;/span&gt;x &lt;span style="color:#f92672"&gt;=&lt;/span&gt; x;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; }
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#75715e"&gt;// 类里实现的函数，默认 inline，可省
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;inline&lt;/span&gt; &lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;Bar&lt;/span&gt;(&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; y){
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; x &lt;span style="color:#f92672"&gt;*&lt;/span&gt; y;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; }
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;// 全局函数，默认没有 inline，不加 inline 会报错
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;inline&lt;/span&gt; &lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;Bar&lt;/span&gt;(&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; x, &lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; y){
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; x &lt;span style="color:#f92672"&gt;*&lt;/span&gt; y;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;// 若是模板，编译器会自己 inline，可省
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;template&lt;/span&gt;&lt;span style="color:#f92672"&gt;&amp;lt;&lt;/span&gt;&lt;span style="color:#66d9ef"&gt;typename&lt;/span&gt; T&lt;span style="color:#f92672"&gt;&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;T Qux(T a, T b){
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; a &lt;span style="color:#f92672"&gt;*&lt;/span&gt; b;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;内联函数用，但inline只是建议编译器，实际未必展开，如果开优化&lt;code&gt;-O&lt;/code&gt;了不inline也可能展开（所以只是建议，选择权在编译器）&lt;/p&gt;</description></item><item><title>编译器关键字</title><link>https://www.serialist.top/hugo/posts/64c824f1/</link><pubDate>Thu, 09 Jul 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/64c824f1/</guid><description>&lt;h1 id="编译器关键字"&gt;编译器关键字&lt;/h1&gt;
+&lt;p&gt;各种编译器会自己定义一些关键字，他们不是标准语法（c99、c++11）中的，而是编译器自己的一些编译和优化操作。&lt;/p&gt;
+&lt;h2 id="字节对齐"&gt;字节对齐&lt;/h2&gt;
+&lt;p&gt;在嵌入式开发中，内存对齐（Alignment）与打包（Packing）是决定数据结构在内存中如何排列的关键。理解 &lt;code&gt;pragma pack&lt;/code&gt; 和 &lt;code&gt;attribute((packed))&lt;/code&gt; 的区别，以及 C99/C++11 对其的支持，是编写底层驱动（如 CAN 协议解析）的基础。&lt;/p&gt;
+&lt;p&gt;虽然它们的目的相同（取消对齐，使结构体大小紧凑），但它们的生效范围和行为有显著区别。&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;strong&gt;特性&lt;/strong&gt;&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;#pragma pack(n)&lt;/strong&gt;&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;&lt;strong&gt;attribute&lt;/strong&gt;((packed))&lt;/strong&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;生效范围&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;对其后&lt;strong&gt;所有&lt;/strong&gt;声明的结构体生效，直到遇到 &lt;code&gt;pack()&lt;/code&gt; 或文件结束。&lt;/td&gt;
+&lt;td&gt;仅对&lt;strong&gt;标记该属性的&lt;/strong&gt;特定结构体或成员生效。&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;标准兼容性&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;主要是编译器扩展（MSVC, GCC, Clang 等均支持）。&lt;/td&gt;
+&lt;td&gt;GCC 和 Clang 特有扩展，MSVC 不支持此写法。&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;行为逻辑&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;设置最大对齐边界为 &lt;code&gt;n&lt;/code&gt; 字节。&lt;/td&gt;
+&lt;td&gt;强制取消所有成员的填充（Padding）。&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;举例：&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#pragma pack(1)
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;struct&lt;/span&gt; Foo{
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;uint8_t&lt;/span&gt; a;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;uint16_t&lt;/span&gt; b;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;uint32_t&lt;/span&gt; c;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;};
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#pragma pack()
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol&gt;
+&lt;li&gt;加 &lt;code&gt;pack&lt;/code&gt;，一个 Foo 占 7 byte；如果不加，按照4字节对齐，就会占 12 byte&lt;/li&gt;
+&lt;li&gt;用完之后记得用 &lt;code&gt;#pragma pack()&lt;/code&gt; 来还原默认对齐，否则所有引用了这个头文件的地方，都会变成 &lt;code&gt;pack(1)&lt;/code&gt;。对于不是一字节对齐的，这样做可能导致内存的读写速度很慢&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="防止头文件重复编译"&gt;防止头文件重复编译&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#pragma once
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;效果和 ifdef 效果一样&lt;/p&gt;</description></item><item><title>卡尔曼滤波</title><link>https://www.serialist.top/hugo/posts/dbe1869a/</link><pubDate>Mon, 06 Jul 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/dbe1869a/</guid><description>&lt;h1 style="text-align: center;"&gt;卡尔曼滤波&lt;/h1&gt;
+&lt;p&gt;卡尔曼是一种递归、考虑噪声后的最优估计的、状态观测器。&lt;/p&gt;
+&lt;p&gt;卡尔曼滤波可以去除噪声，通过动态融合预测和测量的信息，实现对系统真实状态的估计。&lt;/p&gt;
+&lt;p&gt;应用范围：信号处理、导航与定位（如GPS轨迹优化）、机器人控制、传感器数据融合等。&lt;/p&gt;
+&lt;p&gt;基本工作原理：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;用之前数据预测下个数据（基于系统模型的预测）&lt;/li&gt;
+&lt;li&gt;比对测量值和预测值（计算两者的偏差）&lt;/li&gt;
+&lt;li&gt;根据比对结果，按比例综合预测值和测量值，得出结果（通过动态权重调整，权衡预测与测量的可信度）&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 style = "text-align: center"&gt;前置知识&lt;/h2&gt;
+&lt;hr&gt;
+&lt;h3 id="状态状态转移方程"&gt;状态、状态转移方程&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;状态&lt;/strong&gt;，系统某时刻属性。如运动小车的状态，可以是位移、速度、加速度、牵引力等。这些变量综合一起，就是状态，一般表示为向量,记为 ${\mathbf{x}}$。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;状态转移方程&lt;/strong&gt;，是状态从上一刻到下一刻的关系，体现为函数。转移体现在用上个状态，得出下个状态。如 ${x = x_0 + vt}$ 就是一种简单的状态转移方程。状态转移方程常用矩阵和向量表示，简化计算，标准形式为 ${ {x}&lt;em&gt;k = {F} {x}&lt;/em&gt;{k-1} + {G} {u}_{k-1} }$，其中 ${\mathbf{F}_k }$是状态转移矩阵,${ \mathbf{B}_k }$是控制输入矩阵，${ \mathbf{u}_k }$是控制输入（如小车的牵引力）。&lt;/p&gt;
+&lt;h3 id="估计"&gt;估计&lt;/h3&gt;
+&lt;p&gt;测量某个值时，总会有噪声，可能来自环境中不可预测的随机干扰，也可能来自我们没有考虑到的变量。&lt;/p&gt;
+&lt;p&gt;我们想知道某个量的真实值，让噪声的影响最小。这个过程就是估计。&lt;/p&gt;
+&lt;p&gt;估计的本质是&lt;strong&gt;最优化问题&lt;/strong&gt;。&lt;/p&gt;
+&lt;h3 id="协方差"&gt;协方差&lt;/h3&gt;
+&lt;p&gt;协方差，衡量两个变量&lt;strong&gt;线性关系&lt;/strong&gt;的强度（和方向）。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;定义&lt;/strong&gt;：有随机变量 $X, Y$，共 n 组，有“残差” $e(X) = X - \bar X$，同理有 $e(Y)$。协方差为：
+$$
+cov(X,Y) = \frac 1 {n-1} \sum (e(X) \cdot e(Y))
+$$&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;大小：线性相关强度，越大越线性相关&lt;/li&gt;
+&lt;li&gt;正负：正数正相关，负数负相关&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 style = "text-align: center"&gt;卡尔曼滤波&lt;/h2&gt;
+&lt;hr&gt;
+&lt;p&gt;卡尔曼滤波主要分两个部分，预测和更新，通过递归迭代实现对动态系统状态的持续优化估计。&lt;/p&gt;</description></item><item><title>无风无日夏至雨沥沥</title><link>https://www.serialist.top/hugo/posts/bc01e292/</link><pubDate>Thu, 25 Jun 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/bc01e292/</guid><description>&lt;p&gt;2026，生日快乐。&lt;/p&gt;
+&lt;iframe frameborder="no" border="0" marginwidth="0" marginheight="0" width=330 height=86 src="//music.163.com/outchain/player?type=2&amp;id=2727346621&amp;height=66"&gt;&lt;/iframe&gt;
+&lt;p&gt;&lt;img alt="IMG_20260622_155606" loading="lazy" src="https://www.serialist.top/hugo/posts/bc01e292/IMG_20260622_155606.webp"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260614_214935" loading="lazy" src="https://www.serialist.top/hugo/posts/bc01e292/IMG_20260614_214935.webp"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260602_141608" loading="lazy" src="https://www.serialist.top/hugo/posts/bc01e292/IMG_20260602_141608.webp"&gt;&lt;/p&gt;
+&lt;img src="./assets/IMG_20260513_140217.webp" alt="IMG_20260513_140217" style="zoom: 25%;" /&gt;
+&lt;img src="./assets/IMG_20260522_152737.webp" alt="IMG_20260522_152737" style="zoom: 25%;" /&gt;
+&lt;p&gt;&lt;img alt="IMG_20260527_103251" loading="lazy" src="https://www.serialist.top/hugo/posts/bc01e292/IMG_20260527_103251.webp"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260523_230612" loading="lazy" src="https://www.serialist.top/hugo/posts/bc01e292/IMG_20260523_230612.webp"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260602_062325" loading="lazy" src="https://www.serialist.top/hugo/posts/bc01e292/IMG_20260602_062325.webp"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260602_145535" loading="lazy" src="https://www.serialist.top/hugo/posts/bc01e292/IMG_20260602_145535.webp"&gt;&lt;/p&gt;
+&lt;img src="./assets/IMG_20260528_213003-1782320344071-33.webp" alt="IMG_20260528_213003" style="zoom:25%;" /&gt;
+&lt;p&gt;&lt;img alt="IMG_20260604_175421" loading="lazy" src="https://www.serialist.top/hugo/posts/bc01e292/IMG_20260604_175421.webp"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="IMG_20260530_190356" loading="lazy" src="https://www.serialist.top/hugo/posts/bc01e292/IMG_20260530_190356.webp"&gt;&lt;/p&gt;
+&lt;p&gt;遗憾是春留给夏的落花，风融化不敢诀别春的我。&lt;/p&gt;
+&lt;p&gt;明天会更好吗？&lt;/p&gt;</description></item><item><title>STM32 芯片锁死的解决</title><link>https://www.serialist.top/hugo/posts/b174dbaf/</link><pubDate>Sun, 10 May 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/b174dbaf/</guid><description>&lt;h1 id="stm32-芯片锁死的解决"&gt;STM32 芯片锁死的解决&lt;/h1&gt;
+&lt;h2 id="原因"&gt;原因&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;没设置烧录方式，导致sw烧录口无法用&lt;/p&gt;
+&lt;p&gt;&lt;img alt="image-20260510234653033" loading="lazy" src="https://www.serialist.top/hugo/posts/b174dbaf/image-20260510234653033.png"&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="串口烧录法"&gt;串口烧录法&lt;/h2&gt;
+&lt;p&gt;可解决没设debug为sw造成的问题。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;下载 FlyMcu&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;将 BOOT 0 引脚接高电平&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;编译二进制 hex 源文件&lt;/p&gt;
+&lt;p&gt;&lt;img alt="e05109f35abcce25cda9f4b378913b4e" loading="lazy" src="https://www.serialist.top/hugo/posts/b174dbaf/e05109f35abcce25cda9f4b378913b4e.jpg"&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;在 flymcu 中选择 hex文件&lt;/p&gt;
+&lt;p&gt;&lt;img alt="2" loading="lazy" src="https://www.serialist.top/hugo/posts/b174dbaf/2-1778424253287-6.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="3" loading="lazy" src="https://www.serialist.top/hugo/posts/b174dbaf/3.jpg"&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;把 stm32 的串口用 TTL 转 USB 模块连接电脑&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;设置 flymcu&lt;/p&gt;
+&lt;p&gt;&lt;img alt="4" loading="lazy" src="https://www.serialist.top/hugo/posts/b174dbaf/4.jpg"&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;用 flymcu 烧录&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;将 boot0 接地 然后正常烧录&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>使用 ffmpeg 简单压缩视频</title><link>https://www.serialist.top/hugo/posts/688320fc/</link><pubDate>Thu, 30 Apr 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/688320fc/</guid><description>&lt;h1 id="使用-ffmpeg-简单压缩视频"&gt;使用 ffmpeg 简单压缩视频&lt;/h1&gt;
+&lt;p&gt;ffmpeg是一个相当优秀的、开源的、音频视频图片处理框架。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;因为英语课需要做presentation并拍视频但是手机默认画质高导致视频太大上无法上传学校课程平台网站所以顺便了解了ffmpeg其实还是很好用的。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="使用参数说明"&gt;使用参数说明&lt;/h2&gt;
+&lt;p&gt;ffmpeg 用命令行执行，如：&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;ffmpeg -i input.mp4 -c:v libx265 -preset fast -b:v 2500k -c:a aac -b:a 128k output.mp4&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;-i&lt;/code&gt;后加输入文件&lt;code&gt;input.mp4&lt;/code&gt;，命令最后加输出文件&lt;code&gt;output.mp4&lt;/code&gt;，中间的是指令：&lt;/p&gt;
+&lt;h2 id="指令含义"&gt;指令含义&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;-c:v libx265&lt;/code&gt;，等同于&lt;code&gt;-vcodec libx265&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;c是codec编码器，v是video视频。指输出视频编码器 H.265/HEVC 编码器&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;-preset fast&lt;/code&gt;，设置编码速度
+fast 是一个折中的选择，你可以根据需求选择 ultrafast, medium, slow 等&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;-b:v 2500k&lt;/code&gt;，等同于&lt;code&gt;-vbitrate&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;b是bitrate波特率，指输出视频比特率为 2500 kbps&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;-c:a aac&lt;/code&gt;，即&lt;code&gt;-acodec&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;变音频编码为 AAC 格式&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;-b:a 128k&lt;/code&gt;，即&lt;code&gt;-abitrate&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;设置音频比特率为 128 kbps&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Markdown、Tex和Mermaid</title><link>https://www.serialist.top/hugo/posts/e23e7e4c/</link><pubDate>Sun, 12 Apr 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/e23e7e4c/</guid><description>&lt;h1 id="markdowntex和mermaid"&gt;Markdown、Tex和Mermaid&lt;/h1&gt;
+&lt;h2 id="介绍"&gt;介绍&lt;/h2&gt;
+&lt;p&gt;Markdown 是一种简单的标记语言，他比 HTML 更简单，更易读，而且可以渲染为 HTML。&lt;/p&gt;
+&lt;p&gt;Tex 是一种常用于公式排版的语言，常用于论文等需要数学物理公式的文档。他也可以被渲染，不过往往渲染为 pdf。&lt;/p&gt;
+&lt;p&gt;Mermaid 是一种能表示图标的语言，你可以通过它画一些简单的流程图。&lt;/p&gt;
+&lt;p&gt;Markdown 常常和 Tex、Mermaid 等其他语言搭配，比如使用 Latex 语法来写公式，非常方便，且易迁移。&lt;/p&gt;
+&lt;h2 id="学习"&gt;学习&lt;/h2&gt;
+&lt;p&gt;Markdown 基础教程：&lt;a href="https://markdown.com.cn/basic-syntax/"&gt;Markdown 基本语法 | Markdown 教程&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;菜鸟教程的 Tex 公式教程：&lt;a href="https://www.runoob.com/markdown/md-math.html"&gt;Markdown 数学公式 | 菜鸟教程&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;同样是菜鸟教程 Mermaid 学习：&lt;a href="https://www.runoob.com/markdown/md-draw.html"&gt;Markdown 图表绘制 | 菜鸟教程&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;菜鸟教程的其他内容也可以看看，较为简单，相当适合新手（和名字搭配最好的一集）&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Mermaid 的官方教程，这个语言还可以用来写很多图表，不过流程图更常用一点：&lt;a href="https://mermaid.nodejs.cn/intro/getting-started.html"&gt;Mermaid 用户指南 | Mermaid 中文网&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="使用"&gt;使用&lt;/h2&gt;
+&lt;p&gt;现在有着许多 Markdown 的编辑软件，如 Obsidian 和 Typora 等。我目前主要使用 Typora。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;a href="https://wwaqn.lanzouc.com/iFbDO4ad404b"&gt;Typora 资源&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;大部分编辑器都支持行内、行间公式和 Mermaid 渲染，有的可能需要手动开启如 Typora。&lt;/p&gt;
+&lt;p&gt;Markdown 常缩写为 md，文件后缀名也通常为&lt;code&gt;.md&lt;/code&gt;。&lt;/p&gt;
+&lt;p&gt;同时，如知乎等平台都包括 Markdown 功能，Github 项目常用 Markdown 作为 README 等的文档。&lt;/p&gt;</description></item><item><title>奇淫巧技 in C</title><link>https://www.serialist.top/hugo/posts/d1b1051f/</link><pubDate>Sun, 12 Apr 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/d1b1051f/</guid><description>&lt;h1 id="奇淫巧技-in-c"&gt;奇淫巧技 in C&lt;/h1&gt;
+&lt;blockquote&gt;
+&lt;p&gt;其实只是一些语法糖，并不是奇淫巧技。但不能因为重心放在研究语法技巧，而遗忘真正的事情。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="c99-复合字面量"&gt;C99 复合字面量&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;void&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;foo&lt;/span&gt;(&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; data[&lt;span style="color:#ae81ff"&gt;4&lt;/span&gt;]);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;void&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;bar&lt;/span&gt;(){
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#a6e22e"&gt;foo&lt;/span&gt;((&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt;[&lt;span style="color:#ae81ff"&gt;4&lt;/span&gt;]){&lt;span style="color:#ae81ff"&gt;1000&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#ae81ff"&gt;2000&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#ae81ff"&gt;1000&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#ae81ff"&gt;0&lt;/span&gt;});
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;复合，指可用于数组、结构体。结构体可以指定成员（参考下面）&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;C99 特性。不过现在环境都支持 C99 吧&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;本质是创建匿名变量，其实可以用类似&lt;code&gt;int *a=(int[4]{1, 2, 3, 4}&lt;/code&gt;来当变量使，但是及其不建议，当临时变量用就行&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;下面这种写法是不行的：&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; a[&lt;span style="color:#ae81ff"&gt;4&lt;/span&gt;];
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;a&lt;span style="color:#f92672"&gt;=&lt;/span&gt;(&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt;[&lt;span style="color:#ae81ff"&gt;4&lt;/span&gt;]{&lt;span style="color:#ae81ff"&gt;1&lt;/span&gt;, &lt;span style="color:#ae81ff"&gt;2&lt;/span&gt;, &lt;span style="color:#ae81ff"&gt;3&lt;/span&gt;, &lt;span style="color:#ae81ff"&gt;4&lt;/span&gt;};
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;但结构体可以&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;typedef&lt;/span&gt; &lt;span style="color:#66d9ef"&gt;struct&lt;/span&gt; {&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; a; &lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; b} &lt;span style="color:#66d9ef"&gt;foo_t&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;foo_t&lt;/span&gt; foo;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;foo &lt;span style="color:#f92672"&gt;=&lt;/span&gt; {&lt;span style="color:#ae81ff"&gt;1&lt;/span&gt;, &lt;span style="color:#ae81ff"&gt;2&lt;/span&gt;};
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;但结构体可以变量互相赋值，但数组不行。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;一般用于创建字面量&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;a href="https://zhuanlan.zhihu.com/p/385523590"&gt; C语言复合字面量应该如何使用？ - 知乎&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="c99指定初始化器designated-initializers"&gt;C99：指定初始化器（Designated Initializers）&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;struct&lt;/span&gt; foo{
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; a;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;float&lt;/span&gt; b;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;char&lt;/span&gt; c;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;};
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;void&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;bar&lt;/span&gt;(){
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;struct&lt;/span&gt; foo x &lt;span style="color:#f92672"&gt;=&lt;/span&gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; .a &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;114&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; .b &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;51.4f&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; .c &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#e6db74"&gt;&amp;#39;f&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; };
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; y[&lt;span style="color:#ae81ff"&gt;4&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; [&lt;span style="color:#ae81ff"&gt;0&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;0&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; [&lt;span style="color:#ae81ff"&gt;1&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;7&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; [&lt;span style="color:#ae81ff"&gt;2&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;2&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; [&lt;span style="color:#ae81ff"&gt;3&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;1&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; }
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol&gt;
+&lt;li&gt;用 &lt;code&gt;.成员名&lt;/code&gt; （结构体）或&lt;code&gt;[index]&lt;/code&gt;（数组）指定赋值&lt;/li&gt;
+&lt;li&gt;可不按顺序&lt;/li&gt;
+&lt;li&gt;未赋值，自动赋值 0 / 空值&lt;/li&gt;
+&lt;li&gt;仅能初始化，运行中不能这样&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="字符串字面量拼接"&gt;字符串字面量拼接&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;char&lt;/span&gt; &lt;span style="color:#f92672"&gt;*&lt;/span&gt;s &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#e6db74"&gt;&amp;#34;aaa&amp;#34;&amp;#34;bbb&amp;#34;&lt;/span&gt;; &lt;span style="color:#75715e"&gt;// &amp;#34;aaabbb&amp;#34;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;// ======== usage ========
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#define VERSION &amp;#34;v1.2.0&amp;#34;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#define DEVICE &amp;#34;STM32H723&amp;#34;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;foo&lt;/span&gt;(&lt;span style="color:#e6db74"&gt;&amp;#34;version: &amp;#34;&lt;/span&gt; VERSION &lt;span style="color:#e6db74"&gt;&amp;#34;, device: &amp;#34;&lt;/span&gt; DEVICE);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;// 相当于 foo(&amp;#34;version: v1.2.0, device: STM32H723&amp;#34;);
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol&gt;
+&lt;li&gt;仅用于字面量字符串，也就是常量（const 不行）才可以，变量不行&lt;/li&gt;
+&lt;li&gt;很老的特性，古代就可以用了，但是似乎平常用的很少&lt;/li&gt;
+&lt;li&gt;C99 之前就可以用，但是 C99 才允许普通字符串 + 宽字符串（如 &lt;code&gt;&amp;quot;abc&amp;quot; L&amp;quot;def&amp;quot;&lt;/code&gt;）&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>博客踩坑记录</title><link>https://www.serialist.top/hugo/posts/8f6419bb/</link><pubDate>Fri, 10 Apr 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/8f6419bb/</guid><description>&lt;h1 id="博客踩坑记录"&gt;博客踩坑记录&lt;/h1&gt;
+&lt;h2 id="typora-相关配置"&gt;Typora 相关配置&lt;/h2&gt;
+&lt;p&gt;Markdown 编辑器有很多，如常常用于写笔记的 Obsidian。但最终我选用了鉴于 Typora，因为他更轻量一点。&lt;/p&gt;
+&lt;p&gt;Markdown 相关内容请看本站文章 &lt;a href="https://www.serialist.top/blog/e23e7e4c/"&gt;Markdown、Tex和Mermaid&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt;在菜单的&lt;code&gt;文件 - 偏好设置&lt;/code&gt;中进行设置。我开启的设置有&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;数学公式渲染&lt;/li&gt;
+&lt;li&gt;mermaid 渲染&lt;/li&gt;
+&lt;li&gt;图像复制在&lt;code&gt;./asstes&lt;/code&gt;文件夹&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;此外，我倾向于开启用&lt;code&gt;Tab&lt;/code&gt;做缩进符，建议开启。&lt;/p&gt;
+&lt;p&gt;你还可以通过下面这个选项，在右键菜单添加&lt;code&gt;创建 md 文件&lt;/code&gt;的快捷项：&lt;/p&gt;
+&lt;p&gt;&lt;img alt="image-20260410161201713" loading="lazy" src="https://www.serialist.top/hugo/posts/8f6419bb/image-20260410161201713.png"&gt;&lt;/p&gt;
+&lt;h3 id="自定义命令行导出文件"&gt;自定义命令行导出文件&lt;/h3&gt;
+&lt;p&gt;在&lt;code&gt;偏好设置 - 导出&lt;/code&gt;中，你还可以自定义命令行命令，来自定义操作&lt;/p&gt;
+&lt;p&gt;我在自己的博客仓库中编写了&lt;code&gt;manage.py&lt;/code&gt;来处理文件，所以可以调用：&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;python &amp;#34;path-to-my-site\manage.py&amp;#34; add --config &amp;#34;path-to-my-site\manage.yaml&amp;#34; -i &amp;#34;${currentPath}&amp;#34;
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;这里的&lt;code&gt;${currentPath}&lt;/code&gt;是一个占位符，表示当前单个文件的路径。&lt;/p&gt;
+&lt;p&gt;注意这个占位符要用引号包括&lt;code&gt;&amp;quot;${currentPath}&amp;quot;&lt;/code&gt;，或者如果文件路径带空格，命令行命令会有问题。&lt;/p&gt;
+&lt;h2 id="markedjs--mathjax--mermaid-前端渲染"&gt;Marked.js + MathJax + Mermaid 前端渲染&lt;/h2&gt;
+&lt;p&gt;我采用单页面网站，每次后端拉取 md 文件渲染。&lt;/p&gt;
+&lt;p&gt;Markdown 渲染实在是最大的一个坑，尤其是和 MathJax 一起。&lt;/p&gt;
+&lt;h3 id="mathjax-渲染"&gt;mathjax 渲染&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;不渲染&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;先 marked 渲染导致公式内部有问题&lt;/p&gt;
+&lt;p&gt;解决方法：先把公式保护起来，渲染 md 后再放回去渲染 tex 公式&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-javascript" data-lang="javascript"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;const&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;MathProtector&lt;/span&gt; &lt;span style="color:#f92672"&gt;=&lt;/span&gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#a6e22e"&gt;blockMath&lt;/span&gt;&lt;span style="color:#f92672"&gt;:&lt;/span&gt; [],
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#a6e22e"&gt;inlineMath&lt;/span&gt;&lt;span style="color:#f92672"&gt;:&lt;/span&gt; [],
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#a6e22e"&gt;protect&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;md&lt;/span&gt;) {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;this&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;blockMath&lt;/span&gt; &lt;span style="color:#f92672"&gt;=&lt;/span&gt; [];
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;this&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;inlineMath&lt;/span&gt; &lt;span style="color:#f92672"&gt;=&lt;/span&gt; [];
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;md&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;replace&lt;/span&gt;(&lt;span style="color:#e6db74"&gt;/(```[\s\S]*?```|`[^`\n]+`)|(\$\$[\s\S]+?\$\$)|(\$[^$\n]+\$)/g&lt;/span&gt;, (&lt;span style="color:#a6e22e"&gt;match&lt;/span&gt;, &lt;span style="color:#a6e22e"&gt;code&lt;/span&gt;, &lt;span style="color:#a6e22e"&gt;block&lt;/span&gt;, &lt;span style="color:#a6e22e"&gt;inline&lt;/span&gt;) =&amp;gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#75715e"&gt;// 如果代码块，不动，防止代码块被误处理
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;if&lt;/span&gt; (&lt;span style="color:#a6e22e"&gt;code&lt;/span&gt;) &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;code&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#75715e"&gt;// 如果行间公式
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;if&lt;/span&gt; (&lt;span style="color:#a6e22e"&gt;block&lt;/span&gt;) {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;const&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;formula&lt;/span&gt; &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;block&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;slice&lt;/span&gt;(&lt;span style="color:#ae81ff"&gt;2&lt;/span&gt;, &lt;span style="color:#f92672"&gt;-&lt;/span&gt;&lt;span style="color:#ae81ff"&gt;2&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;const&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;index&lt;/span&gt; &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#66d9ef"&gt;this&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;blockMath&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;length&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;this&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;blockMath&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;push&lt;/span&gt;(&lt;span style="color:#e6db74"&gt;`$$ \n\\displaylines{&lt;/span&gt;&lt;span style="color:#e6db74"&gt;${&lt;/span&gt;&lt;span style="color:#a6e22e"&gt;formula&lt;/span&gt;&lt;span style="color:#e6db74"&gt;}&lt;/span&gt;&lt;span style="color:#e6db74"&gt;} \n$$`&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; &lt;span style="color:#e6db74"&gt;`\n\n&amp;lt;div id=&amp;#34;BLOCK_MATH_&lt;/span&gt;&lt;span style="color:#e6db74"&gt;${&lt;/span&gt;&lt;span style="color:#a6e22e"&gt;index&lt;/span&gt;&lt;span style="color:#e6db74"&gt;}&lt;/span&gt;&lt;span style="color:#e6db74"&gt;&amp;#34;&amp;gt;&amp;lt;/div&amp;gt;\n\n`&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; }
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#75715e"&gt;// 如果行内公式
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;if&lt;/span&gt; (&lt;span style="color:#a6e22e"&gt;inline&lt;/span&gt;) {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;const&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;formula&lt;/span&gt; &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;inline&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;slice&lt;/span&gt;(&lt;span style="color:#ae81ff"&gt;1&lt;/span&gt;, &lt;span style="color:#f92672"&gt;-&lt;/span&gt;&lt;span style="color:#ae81ff"&gt;1&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#75715e"&gt;// 如果只有一个$就跳过
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;if&lt;/span&gt; (&lt;span style="color:#a6e22e"&gt;formula&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;trim&lt;/span&gt;().&lt;span style="color:#a6e22e"&gt;length&lt;/span&gt; &lt;span style="color:#f92672"&gt;===&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;0&lt;/span&gt;) &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;inline&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;const&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;index&lt;/span&gt; &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#66d9ef"&gt;this&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;inlineMath&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;length&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;this&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;inlineMath&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;push&lt;/span&gt;(&lt;span style="color:#e6db74"&gt;`$&lt;/span&gt;&lt;span style="color:#e6db74"&gt;${&lt;/span&gt;&lt;span style="color:#a6e22e"&gt;formula&lt;/span&gt;&lt;span style="color:#e6db74"&gt;}&lt;/span&gt;&lt;span style="color:#e6db74"&gt;$`&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; &lt;span style="color:#e6db74"&gt;`INLINE_MATH_&lt;/span&gt;&lt;span style="color:#e6db74"&gt;${&lt;/span&gt;&lt;span style="color:#a6e22e"&gt;index&lt;/span&gt;&lt;span style="color:#e6db74"&gt;}&lt;/span&gt;&lt;span style="color:#e6db74"&gt;`&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; }
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;match&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; });
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; },
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#a6e22e"&gt;restore&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;html&lt;/span&gt;) {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#75715e"&gt;// 还原行内
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;this&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;inlineMath&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;forEach&lt;/span&gt;((&lt;span style="color:#a6e22e"&gt;math&lt;/span&gt;, &lt;span style="color:#a6e22e"&gt;i&lt;/span&gt;) =&amp;gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#a6e22e"&gt;html&lt;/span&gt; &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;html&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;replace&lt;/span&gt;(&lt;span style="color:#e6db74"&gt;`INLINE_MATH_&lt;/span&gt;&lt;span style="color:#e6db74"&gt;${&lt;/span&gt;&lt;span style="color:#a6e22e"&gt;i&lt;/span&gt;&lt;span style="color:#e6db74"&gt;}&lt;/span&gt;&lt;span style="color:#e6db74"&gt;`&lt;/span&gt;, &lt;span style="color:#a6e22e"&gt;math&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; });
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;html&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; },
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#a6e22e"&gt;restoreBlocks&lt;/span&gt;(&lt;span style="color:#a6e22e"&gt;container&lt;/span&gt;) {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#75715e"&gt;// 还原块级
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;this&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;blockMath&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;forEach&lt;/span&gt;((&lt;span style="color:#a6e22e"&gt;math&lt;/span&gt;, &lt;span style="color:#a6e22e"&gt;i&lt;/span&gt;) =&amp;gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;const&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;el&lt;/span&gt; &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;container&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;querySelector&lt;/span&gt;(&lt;span style="color:#e6db74"&gt;`#BLOCK_MATH_&lt;/span&gt;&lt;span style="color:#e6db74"&gt;${&lt;/span&gt;&lt;span style="color:#a6e22e"&gt;i&lt;/span&gt;&lt;span style="color:#e6db74"&gt;}&lt;/span&gt;&lt;span style="color:#e6db74"&gt;`&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;if&lt;/span&gt; (&lt;span style="color:#a6e22e"&gt;el&lt;/span&gt;) &lt;span style="color:#a6e22e"&gt;el&lt;/span&gt;.&lt;span style="color:#a6e22e"&gt;outerHTML&lt;/span&gt; &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;math&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; });
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; }
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;};
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start="2"&gt;
+&lt;li&gt;
+&lt;p&gt;不换行，行间公式用&lt;code&gt;\\&lt;/code&gt;来换行有问题&lt;/p&gt;</description></item><item><title>PID 控制器 - 1</title><link>https://www.serialist.top/hugo/posts/3deea09a/</link><pubDate>Fri, 13 Mar 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/3deea09a/</guid><description>&lt;h1 id="pid-控制器---1"&gt;PID 控制器 - 1&lt;/h1&gt;
+&lt;p&gt;PID，比例-微分-积分控制，是大部分控制人的第一课。&lt;/p&gt;
+&lt;p&gt;从 PID 开始，“电控” 不再只是电子电路、寄存器和代码，而是建立在此基础上的控制，成为真正的电&lt;strong&gt;控&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;通过 PID 控制算法，你可以很容易的控制电机旋转、平衡车等许多以前难以控制的系统。&lt;/p&gt;
+&lt;h2 id="控制是什么"&gt;控制是什么&lt;/h2&gt;
+&lt;p&gt;控制就是通过某种方法，让系统达到目标状态。&lt;/p&gt;
+&lt;h3 id="系统和状态"&gt;系统和状态&lt;/h3&gt;
+&lt;p&gt;如果我们控制一个平衡车，就可以把它叫做一个系统，它是我们控制的对象。&lt;/p&gt;
+&lt;p&gt;系统本质就是一个函数：输入一个量，然后得到下一刻状态
+$$
+u = \begin{pmatrix} 电机力矩 \end{pmatrix} \
+x = \begin{pmatrix} 倾角 \ 倾角角速度 \ 位移 \ 速度 \end{pmatrix} \
+x_t, u_t \overset{f}{\rightarrow}x_{t+1}
+$$&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;实际状态转移方程，应该写为$\dot x = f(x,u)$，不过为了方便可以理解为这种时间的递推关系&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;u 叫控制量，x 叫状态变量，f 就是这个平衡车系统。&lt;/p&gt;
+&lt;p&gt;通过力学和运动学建模，函数 f 是可以写出来的，但大多数时候它都相当复杂。&lt;/p&gt;
+&lt;h3 id="开环和闭环"&gt;开环和闭环&lt;/h3&gt;
+&lt;p&gt;通过某种规律直接控制，而不去检查到底有没有达到目标，这是开环控制：&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code class="language-mermaid" data-lang="mermaid"&gt;graph LR
+input((输入)) --目标值（target）--&amp;gt; controller[控制器]
+controller --控制量（u）--&amp;gt; actuator[执行器]
+actuator --力、力矩等--&amp;gt; system[被控制的系统]
+system --&amp;gt; y((系统状态))
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;检查了当前状态和目标的差距，再根据这个差距去控制，这是闭环控制：&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code class="language-mermaid" data-lang="mermaid"&gt;graph LR
+input((输入)) --目标值（target）--&amp;gt; controller[控制器]
+controller --控制量（u）--&amp;gt; actuator[执行器]
+actuator --力、力矩等--&amp;gt; system[被控制的系统]
+system --&amp;gt; y((系统状态))
+system --&amp;gt; sensor[传感器]
+sensor --测量值（measrue）--&amp;gt; controller
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;开环大部分情况都不一定能达到目标，而闭环通过了解还差多少，可以更逼近目标。&lt;/p&gt;</description></item><item><title>模、余数、取整</title><link>https://www.serialist.top/hugo/posts/b68bdea0/</link><pubDate>Fri, 06 Feb 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/b68bdea0/</guid><description>&lt;h1 id="模余数取整"&gt;模、余数、取整&lt;/h1&gt;
+&lt;h2 id="取整"&gt;取整&lt;/h2&gt;
+&lt;p&gt;取模包括很多种。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;floor 向下取整（数学符号：$\lfloor x \rfloor$）&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;floor(3.14) = 3
+floor(-3.14) = -4
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;ceil 向上取整（数学符号：$\lceil x \rceil$）&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;ceil(3.14) = 4
+ceil(-3.14) = -3
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;round 四舍五入（你会的）&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;trunc 截断取整：直接抛弃小数部分&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;trunc(3.14) = 3
+trunc(-3.14) = -3
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="模和余数"&gt;模和余数&lt;/h2&gt;
+&lt;p&gt;数论中，求余数（remainder）和取模运算（mod）是完全相同的：
+$$
+remainder = a \mod b = a - b \lfloor \frac ab \rfloor
+$$
+编程实现应当为：&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;a - b * floor(a / b)
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;但是在编程语言中的实现却不是这样。&lt;/p&gt;
+&lt;p&gt;C 语言 math 库的 fmod 函数，实际相当于：&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;a - b * trunc(a / b)
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;另一个 remainder 函数，相当于：&lt;/p&gt;</description></item><item><title>RM 开源资料汇总</title><link>https://www.serialist.top/hugo/posts/bc94e4fe/</link><pubDate>Wed, 21 Jan 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/bc94e4fe/</guid><description>&lt;h1 style="text-align: center;"&gt;RM 开源资料汇总&lt;/h1&gt;
+&lt;blockquote&gt;
+&lt;p&gt;持续更新ing&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="前言"&gt;前言&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;多用搜索引擎，多找一些文章看，如博客园、CSDN、知乎、个人博客，个人网站&lt;/li&gt;
+&lt;li&gt;多看 &lt;a href="https://bbs.robomaster.com"&gt;RM 官方论坛&lt;/a&gt;，学会看开源，有时候自己的经验和奇思妙想，已经是现有的理论了，少走弯路不造不必要的轮子&lt;/li&gt;
+&lt;/ol&gt;
+&lt;hr&gt;
+&lt;h1 id="技术之外"&gt;技术之外&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/blob/main/README-zh_CN.md"&gt;提问的智慧&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://bbs.robomaster.com/article/810096?source=4"&gt;【提问的艺术】RM版&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id="数学与控制基础"&gt;数学与控制基础&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://space.bilibili.com/230105574"&gt;【控制理论】DR_CAN&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;控制理论相关知识，全面且通俗，需要一定数学门槛&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://www.bilibili.com/video/BV1ys411472E/?share_source=copy_web&amp;amp;vd_source=a0b30c57e9db0024aafc5b552bf0e321"&gt;【线性代数的本质】3Blue1Brown&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;非常及其强烈建议看的数学内容。3B1B的其他视频同样推荐，适合初学数学时建立直观的数学印象&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://www.zhihu.com/column/c_1296379521394929664"&gt;【状态估计/控制算法实践】知乎 韭菜的菜&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python"&gt;【Github】基于 py 的卡尔曼滤波教程&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id="物品使用"&gt;物品使用&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://bbs.robomaster.com/article/9289"&gt;【RoboMaster 社区】大疆电池使用&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://bbs.robomaster.com/article/9629?source=4"&gt;【RoboMaster 社区】 DT7 &amp;amp; DR16遥控接收系统 使用与维护手册&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://bbs.robomaster.com/article/9654"&gt;【分享贴】DT7的简易修理和校准-RoboMaster 社区&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://bbs.robomaster.com/article/1639001?source=4#head1"&gt;GM6020接口维修-RoboMaster 社区&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://bbs.robomaster.com/article/9633?source=4"&gt;省钱小窍门—RoboMaster产品返厂维修指南-RoboMaster 社区&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id="编程与程序设计"&gt;编程与程序设计&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://shen-jiewen.github.io/2024/11/18/%E7%94%B5%E6%8E%A7%E7%BB%84%E4%BB%A3%E7%A0%81%E8%A7%84%E8%8C%83/"&gt;电控组代码规范 | Javen的技术博客&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id="github"&gt;GitHub&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://github.com/scutrobotlab"&gt;SCUTRobotLab - 华东理工&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id="网站"&gt;网站&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://sjtu-robomaster-team.github.io/"&gt;上海交通大学 RoboMaster 交龙战队博客 | 云汉交龙&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://zju-helloworld.github.io/Wiki/"&gt;Hello World - 浙大技术知识库&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://docs.015609.best/"&gt;浙理钱塘蛟 - 浙理战队技术文档&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://hi-ling.github.io/robomaster_website/"&gt;Smateroboter&lt;/a&gt;&lt;/p&gt;
+&lt;h1 id="电控---通用"&gt;电控 - 通用&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://space.bilibili.com/6100925"&gt;【STM32 基础 + Freertos 教程】keysking&lt;/a&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;动画 stm32 入门教程，清晰有意思，没有江科大的那么乏味，也不至于过于硬件底层&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://space.bilibili.com/337732684/lists/1043942?type=season"&gt;【RoboMaster 电控教程】合集 中科大&lt;/a&gt;&lt;/p&gt;</description></item><item><title>RM物资目录</title><link>https://www.serialist.top/hugo/posts/eae5e989/</link><pubDate>Tue, 25 Nov 2025 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/eae5e989/</guid><description>&lt;h1 id="rm物资目录"&gt;RM物资目录&lt;/h1&gt;
+&lt;blockquote&gt;
+&lt;p&gt;持续更新ing&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="电机和电调"&gt;电机和电调&lt;/h2&gt;
+&lt;h3 id="m3508--c620"&gt;M3508 &amp;amp; C620&lt;/h3&gt;
+&lt;p&gt;官网链接：&lt;a href="https://www.robomaster.com/zh-CN/products/components/general/M3508"&gt;M3508减速电机套装&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" loading="lazy" src="https://www.serialist.top/hugo/posts/eae5e989/m3508-01.76b56e4.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;最常见的直流减速电机，提供动力。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;通常作为轮毂电机，驱动底盘运动&lt;/li&gt;
+&lt;li&gt;减速箱可拆卸，无减速箱时可用做发射的摩擦轮电机&lt;/li&gt;
+&lt;li&gt;搭配 C620 电调（右侧），与电机之间由 7pin GH1.25 编码器线和三相线连接&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;参数：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;减速比：约 3591/187（约 19/1）&lt;/li&gt;
+&lt;li&gt;带减速箱力矩常数：0.3 Nm/A&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="m2006--c610"&gt;M2006 &amp;amp; C610&lt;/h3&gt;
+&lt;p&gt;官网链接：&lt;a href="https://www.robomaster.com/zh-CN/products/components/general/M2006"&gt;M2006 动力系统&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="img" loading="lazy" src="https://www.serialist.top/hugo/posts/eae5e989/m2006-01.817e2f9.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;小型电机，是M3508的轻量版。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;可作为供弹拨盘电机，或其他较小的地方&lt;/li&gt;
+&lt;li&gt;搭配 C610 电调（右侧），4 pin GH1.25 编码器线和三相线&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;参数：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;去减速箱，自带连轴齿轮：0.4模，9齿，变位+0.5左右&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="gm6020"&gt;GM6020&lt;/h3&gt;
+&lt;p&gt;&lt;img alt="img" loading="lazy" src="https://www.serialist.top/hugo/posts/eae5e989/pc-img-1.a3418b7.png"&gt;&lt;/p&gt;
+&lt;p&gt;这是一款&lt;strong&gt;云台&lt;/strong&gt;电机，常用于 pitch 轴和 yaw 轴上（即云台电机），也可用作舵轮的舵向电机。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;中空（空心轴），可放置直径 &amp;lt;=18mm 的导电滑环&lt;/li&gt;
+&lt;li&gt;反馈角度是绝对位置，不因断电改变零点位置&lt;/li&gt;
+&lt;li&gt;内置电调，直接连接 CAN 总线&lt;/li&gt;
+&lt;li&gt;可以使用电流或电压控制电机，电流控制需要使用上位机设置打开&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id="3510"&gt;3510&lt;/h3&gt;
+&lt;p&gt;官网链接：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href="https://www.robomaster.com/zh-CN/products/components/detail/140"&gt;RoboMaster 3510减速电机&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href="https://www.robomaster.com/zh-CN/products/components/detail/136"&gt;RoboMaster 820R 电调&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img alt="img" loading="lazy" src="https://www.serialist.top/hugo/posts/eae5e989/3510-1.jpg"&gt;&lt;/p&gt;
+&lt;p&gt;很古代的电机，大概是 M3508 的远古版本，搭配 820R 电调使用，都已绝版不再使用。&lt;/p&gt;
+&lt;h3 id="gm3510"&gt;GM3510&lt;/h3&gt;
+&lt;p&gt;官网链接：&lt;a href="https://www.robomaster.com/zh-CN/products/components/detail/127"&gt;RoboMaster GM3510 直流无刷电机&lt;/a&gt;&lt;/p&gt;</description></item><item><title>中国业余无线电发展史</title><link>https://www.serialist.top/hugo/posts/0d311a96/</link><pubDate>Tue, 25 Nov 2025 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/0d311a96/</guid><description>&lt;h1 id="中国业余无线电发展史"&gt;中国业余无线电发展史&lt;/h1&gt;
+&lt;blockquote&gt;
+&lt;p&gt;业余无线电通信是是一项鼓励人们去从事无线电收信和发信实践的业余兴趣爱好活动。业余无线电爱好者系指经正式批准的、对无线电技术有兴趣的人，其兴趣纯系个人爱好而不涉及谋取利润&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;在1893年，特斯拉第一次公开展示无线电通信来，业余无线电活动便应运而生。二十世纪三十年代，中国逐渐开始了业余无线电领域的民间探索，发展起了无线电领域的技术。&lt;/p&gt;
+&lt;p&gt;作为新民主主义“科学”影响下的产物和当今数字时代的基础技术，中国业余无线电爱好者群体的发展，映射出了历史变迁与政策变化对民间科技力量的塑造作用，也展现了其对国家科技事业进步和发展推动。&lt;/p&gt;
+&lt;p&gt;本文将简单介绍中国业余无线电事业在1920到今天的发展历史，回顾中国业余无线电的发展进程。&lt;/p&gt;
+&lt;h2 id="1-初步发展和国际化尝试民国时期1920-1937"&gt;1 初步发展和国际化尝试（民国时期1920-1937）&lt;/h2&gt;
+&lt;h3 id="11-先进知识分子引进相关技术"&gt;1.1 先进知识分子引进相关技术&lt;/h3&gt;
+&lt;p&gt;在20年代，受到国际无线电活动的影响和留学回国的知识分子的推动，无线电在中国开始了初步探索。在这一时期，业余无线电尚没有有组织的群体，政府对于个人设立电台严格管控。&lt;/p&gt;
+&lt;p&gt;早在1924年，留学获得斯坦福大学无线电学博士学位，后毅然回国的朱其清先生，便在中国科学社的会议上试验了其自制的中国首台无线电话机。1927 年 , 朱其清先生和留英学者陶胜伯、南洋公学教授张廷金等人集资创办了三极锐电公司，是我国最早期的无线电公司之一。在知识分子的推动下，无线电事业逐渐起步。&lt;/p&gt;
+&lt;p&gt;然而，当时的政府管控严格，当局政府不断提高个人申请电台的门槛。1926年9月公布的《无线电信条例》规定只有能对无线电学术发展作出重要贡献的机构及个人才可设置电台。这使得当时的无线电爱好者无法获得执照，阻碍了业余无线电事业的发展。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="v2-c3493fdc5a10c62c6622ac5a383040c9_1440w" loading="lazy" src="https://www.serialist.top/hugo/posts/0d311a96/v2-c3493fdc5a10c62c6622ac5a383040c9_1440w.png"&gt;&lt;/p&gt;
+&lt;h3 id="12-业余无线电组织的初步建立"&gt;1.2 业余无线电组织的初步建立&lt;/h3&gt;
+&lt;p&gt;30年代，中国无线电爱好者群体初步形成。但业余无线电爱好者的身份一直不被政府承认，并且政府由于害怕无线电对通信安全和执政安全产生影响，长时间试图阻止相关活动。&lt;/p&gt;
+&lt;p&gt;1932年初，第一个由中国人建立的业余无线电组织“中国业余无线电社”诞生，积极宣传业余无线电。如报刊刊载“中國業餘無線電社員張增謙、近自製一不滿五芄特之小電力發報機、用短波餘電台之呼喚、曾達距沪一禹一千英里之美國中部”。这对于中国无线电事业奠定了基础。但由于活动得不到政府支持，而且发展的会员范围太小，所以在1935年年底后逐渐淡出了业余无线电界。&lt;/p&gt;
+&lt;p&gt;1936年4月“振中业余无线电研究社”成立后，社长赵振德曾表示：“…要取得本国政府的认可，如此我们就可以代表中国加入‘国际联盟’，与全世界的业余同志合作”。 但这种热情不仅未得到主管当局支持，反而在1937年5月被交通部下令解散。&lt;/p&gt;
+&lt;p&gt;在这一时期，我国的业余无线电爱好者在复杂的国内外环境下仍然快速发展，为业务无线电事业和业余无线电活动奠定了基础。然而，由于得不到政府的支持甚至受到其阻碍，无线电事业难以进一步发展，也难以与国际业余无线电事业接轨。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="v2-2aff4ed144392ab650ca7751ce10e54a_1440w" loading="lazy" src="https://www.serialist.top/hugo/posts/0d311a96/v2-2aff4ed144392ab650ca7751ce10e54a_1440w.jpg"&gt;&lt;/p&gt;
+&lt;h2 id="2-逐渐成熟和战争中的爱国支援抗日及解放战争时期1937-1949"&gt;2 逐渐成熟和战争中的爱国支援（抗日及解放战争时期1937-1949）&lt;/h2&gt;
+&lt;p&gt;这段时期中，由于局势的改变，业余无线电事业在战争中飞速发展，其组织形式逐渐正规化，并与国际无线电事业接轨。历史变动和政策推动了业余无线电事业的发展，业余无线电爱好者也通过技术力和组织力推动了抗日战争和解放战争的胜利。两者互相促进，密切相关。&lt;/p&gt;
+&lt;h3 id="21-政府获准后的正规化发展"&gt;2.1 政府获准后的正规化发展&lt;/h3&gt;
+&lt;p&gt;抗日战争期间，由于获准辅助国防，业余无线电台活动终于得以公开开展。这期间的技术发展和国际交流奠定了现代中国业余电台组织的基础。&lt;/p&gt;
+&lt;p&gt;出于支援国防，中华业余无线电社于1937年在上海交大召开了大会，决议成立“非常时期服务部”，并于9月得到政府获准，最终正式命名为“军事委员会政治部业余无线电人员战时服务团”。从此，业余电台活动得到了合法的地位。&lt;/p&gt;
+&lt;p&gt;1940年5月5日，“战时服务团”创办了第一届空中年会，将此日定为中国业余无线电节并一直延续至今。&lt;/p&gt;
+&lt;p&gt;1940年9月，“战时服务团”转名为“中国业余无线电协会（CARL）”，它有完整的协会章程、会徽、会歌。1947年CARL加入“国际业余无线电联盟”，其规定的中国地区的呼号分配制度沿用至今。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="wps3" loading="lazy" src="https://www.serialist.top/hugo/posts/0d311a96/wps3.png"&gt;&lt;/p&gt;
+&lt;h3 id="22-爱国主义下的战时转变"&gt;2.2 爱国主义下的战时转变&lt;/h3&gt;
+&lt;p&gt;中国的业余无线电组织在发展之初便与国家安危息息相关。1932首先成立的“中国业余无线电社”便是在卢沟桥事变下诞生的。&lt;/p&gt;
+&lt;p&gt;“战时服务团”成立后，为抗日救亡做了大量工作，如向游击队提供通信设备，培养无线电人才，干扰日军电台，坚持敌后联络等。更有爱好者直接奔赴前线战斗。1940年，国民党军事委员会政治部对服务团表示赞许，特传令嘉奖。这表现了中国业余无线电爱好者对民族救亡图存的巨大贡献。&lt;/p&gt;
+&lt;p&gt;解放战争时期，CARL召开各界代表座谈会，探讨业余无线电如何为新中国服务。一些地方分会的爱好者为了迎接解放，保卫新生政权，在保护设备免受破坏、剿匪、监视国民党残余势力活动、宣传新中国等方面都做出了很大贡献。&lt;/p&gt;
+&lt;p&gt;在战争时代中，无线电得以蓬勃发展，同时也推动了战争的胜利。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="v2-aac1db6200e0669f6dbacddd4f474dec_1440w" loading="lazy" src="https://www.serialist.top/hugo/posts/0d311a96/v2-aac1db6200e0669f6dbacddd4f474dec_1440w.png"&gt;&lt;/p&gt;
+&lt;h3 id="23-国民政府的防备与爱好者自治的尝试"&gt;2.3 国民政府的防备与爱好者自治的尝试&lt;/h3&gt;
+&lt;p&gt;鉴于当时的复杂社会环境，国民政府仍旧难以对爱好者开展的技术研究与试验表示完全信任。特务机构对共产党的秘密监控，导致爱好者的常规通联试验由此受到牵连，业余电台多次被搜查、取缔。无线电通信受到严格监管。&lt;/p&gt;
+&lt;p&gt;1945年11月，军警闯入协会会员苏建雄进行暴力搜查，以私设秘密电台为由将其拘捕并没收全部机器，会员证及会徽、收听证明卡等。拘捕108个小时后，经多方疏通他才得以保释。&lt;/p&gt;
+&lt;p&gt;在复杂局势下，业余无线电的正规化逐渐推进，但个人的业余无线电活动仍然受到阻碍，业余无线电事业难以推广。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="v2-e4d4eacf0c1e1ddeadbf441178d061dd_1440w" loading="lazy" src="https://www.serialist.top/hugo/posts/0d311a96/v2-e4d4eacf0c1e1ddeadbf441178d061dd_1440w.jpg"&gt;&lt;/p&gt;
+&lt;h2 id="3-缓慢进步和政策管制计划经济和冷战时期1949-1978"&gt;3 缓慢进步和政策管制（计划经济和冷战时期1949-1978）&lt;/h2&gt;
+&lt;p&gt;这段时期，业余无线电活动在政府计划下缓慢进行，和国防具有紧密相关，呈现运动竞技的色彩。个人业余无线电爱好者的试验接受和发射活动受到限制。&lt;/p&gt;
+&lt;p&gt;中华人民共和国成立之初，鉴于形势需要，个人和集体的业余电台及其相关的活动被全部禁止。在50年代，“国防体育”下的各地无线电俱乐部有组织有计划地开展了部分活动。&lt;/p&gt;
+&lt;p&gt;1958年在北京举办的“国际快速收发报竞赛”中，为便于对外交往，成立了中国无线电运动协会（CRSA），并建立了新中国的第一个业余电台（BY1PK）。业余无线电活动部分恢复发展。&lt;/p&gt;
+&lt;p&gt;在这段时期，业余无线电活动虽然受到挫折，但仍然有众多爱好者发展技术能力。这反映了历史形势和国家政策对科技爱好者有着很大的影响力，如业余无线电的民间科技群体不能脱离社会发展而独立存在。&lt;/p&gt;
+&lt;h2 id="4-快速发展和信息化时期改革开放时期1978-2020"&gt;4 快速发展和信息化时期（改革开放时期1978-2020）&lt;/h2&gt;
+&lt;h3 id="41-业余无线电活动的迅速发展"&gt;4.1 业余无线电活动的迅速发展&lt;/h3&gt;
+&lt;p&gt;1981年6月，无线电通信界在北京召开座谈会，一致认为应该尽快恢复业余电台活动。同年11月，获准首先恢复集体业余电台活动，恢复了 BY1PK 电台。&lt;/p&gt;
+&lt;p&gt;20世纪八九十年代，集体业余电台在全国得到迅速发展，分布达20多个省份的体委、学校先后建台。1984年，我国在“国际业余无线电联盟”的席位得到恢复。这时期的集体电台活动，在科普知识、拓宽青少年爱好者及加强国际交流等方面，都起到了积极有效的的作用。&lt;/p&gt;
+&lt;p&gt;随着改革开放的深化和老一辈业余无线电爱好者的推进，1992年颁布了《个人业余无线电台管理暂行办法》，不久全国又进行了业余电台操作考试，从此大批爱好者，尤其是青年爱好者源源不断地加入，业余无线电人数迅速增加。&lt;/p&gt;
+&lt;p&gt;改革开放时代，我国业余无线电爱好者蓬勃发展，在开放的政策下成为新时代科技、应急领域的后备军。&lt;/p&gt;
+&lt;h3 id="42-无线电法律法规体系的建立"&gt;4.2 无线电法律法规体系的建立&lt;/h3&gt;
+&lt;p&gt;1982年颁布的《业余无线电台管理暂行规定》，用法规形式确定了开展业余电台活动的积极性，并首先放开了集体电台的限制。1992年颁布了《个人业余无线电台管理暂行办法》确定了个人业余无线电台的合法性。到2012年和2013年，工业和信息化部分别发布了《业余无线电台管理办法》和《关于实施〈业余无线电台管理办法〉若干事项的通知》，建立了完整的新时代业余无线电法律管理体系。&lt;/p&gt;
+&lt;p&gt;通过确立法律法规，明确了“依法设置的业余无线电台受国家法律保护”，有效的推动了民间科技力量的发展。在政策和无线电事业的互动中，法律法规起到了积极作用。&lt;/p&gt;
+&lt;p&gt;今天的业余无线电管理已经步入了信息化管理时代，设台、考试相关活动和通知都可以在线上进行，大大推进了业余无线电治理信息化、现代化水平。&lt;/p&gt;
+&lt;h2 id="5-结语"&gt;5 结语&lt;/h2&gt;
+&lt;p&gt;中国业余无线电事业从民主科学中走来，至今已有近百年历史。如今业余无线电已经走上了正轨，逐步实现现代化、电子化的管理。业余无线电爱好者秉持 “体谅、忠诚、进取、友爱、适度、爱国” 的格言，发展技术水平，结交志同道合的朋友，享受他们的爱好所带来的乐趣。&lt;/p&gt;</description></item><item><title>更新日志（Change Log）指南</title><link>https://www.serialist.top/hugo/posts/1c36e554/</link><pubDate>Sat, 18 Oct 2025 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/1c36e554/</guid><description>&lt;h1 id="更新日志change-log指南"&gt;更新日志（Change Log）指南&lt;/h1&gt;
+&lt;p&gt;迭代和团队开发中，为了让代码改动更加显而易见，一般需要在项目文件下添加一个更新日志。&lt;/p&gt;
+&lt;p&gt;更新日志，防止你的版本们变得疯狂。否则，我们可能要去再痛苦的读代码，这是一件成本很大的事。&lt;/p&gt;
+&lt;p&gt;你每一次改动后的更新日志，是对其他人是友善，也是对自己的谅解。&lt;/p&gt;
+&lt;h2 id="是什么"&gt;是什么&lt;/h2&gt;
+&lt;p&gt;用来记录你对代码的改动。&lt;/p&gt;
+&lt;h2 id="规范"&gt;规范&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;在一些 git 工具中，可以使用 commit 的 log 信息生成 Change Log。 如果你使用这些 git 工具，可能会存在一些不同的规范标准，目的是为了让程序好处理。&lt;/p&gt;
+&lt;p&gt;作为面向人类的帮助文件，更新日志实际上没有一定的规范，让人能看懂就行。规范只是约定成俗和经验。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h3 id="放在"&gt;放在&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;项目文件的最外面的文件夹里&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="名字"&gt;名字&lt;/h3&gt;
+&lt;p&gt;一般是下面几种，都行&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;CHANGELOG.md&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;CHANGELOG&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;CHANGELOG.txt&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="语法"&gt;语法&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;markdown&lt;/li&gt;
+&lt;li&gt;只能 markdown&lt;/li&gt;
+&lt;li&gt;最好不用别的，markdown 还是太权威了&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="形式"&gt;形式&lt;/h3&gt;
+&lt;p&gt;默认可以用中文，国际场景下要用英文&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-markdown" data-lang="markdown"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;# Change Log
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;## version (date)
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;### type
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;-&lt;/span&gt; item
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;-&lt;/span&gt; item
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;## version (date)
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;### type
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;-&lt;/span&gt; item
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;-&lt;/span&gt; item
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;### type
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;-&lt;/span&gt; item
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;-&lt;/span&gt; item
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h4 id="标题"&gt;标题&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Change Log&lt;/li&gt;
+&lt;li&gt;更新日志&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="版本"&gt;版本&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;按照版本号规范&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="日期"&gt;日期&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;*（good）*2025-10-18&lt;/li&gt;
+&lt;li&gt;*（bad）*2025.10.18，2025/10/18，18-10-2025&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="type-类型"&gt;type 类型&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;新增（Features）：新增功能。&lt;/li&gt;
+&lt;li&gt;修复（Fixed）：修复 bug。&lt;/li&gt;
+&lt;li&gt;变更（Changed）：对于某些已存在功能所发生的逻辑变化。&lt;/li&gt;
+&lt;li&gt;优化（Refactored）：性能或结构上的优化，并未带来功能的逻辑变化。&lt;/li&gt;
+&lt;li&gt;即将删除（Deprecated）：不建议使用 or 在以后的版本中即将删除的功能。&lt;/li&gt;
+&lt;li&gt;删除（Removed）：已删除的功能&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;很接近 GIT commit 的格式，但其实略有不同：&lt;/p&gt;</description></item><item><title>大小端字节序</title><link>https://www.serialist.top/hugo/posts/aca28725/</link><pubDate>Mon, 06 Oct 2025 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/aca28725/</guid><description>&lt;h1 id="大小端字节序"&gt;大小端字节序&lt;/h1&gt;
+&lt;p&gt;在数据储存中：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;数据&lt;strong&gt;低&lt;/strong&gt;位 对 地址低位，称为&lt;strong&gt;小端模式&lt;/strong&gt;；&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;数据&lt;strong&gt;高&lt;/strong&gt;位 对 地址低位，称为&lt;strong&gt;大端模式&lt;/strong&gt;。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;STM32 单片机使用小端模式。&lt;/p&gt;
+&lt;h2 id="三个神秘代码"&gt;三个神秘代码&lt;/h2&gt;
+&lt;p&gt;下面有三段代码，用于拆分 uint16_t 到 uint8_t，为了使用串口发送。&lt;/p&gt;
+&lt;p&gt;请分析 buf[1] 和 buf[2] 各是多少？&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;使用指针&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;uint16_t&lt;/span&gt; foo &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;0x0066CCFF&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;uint8_t&lt;/span&gt; buf[&lt;span style="color:#ae81ff"&gt;8&lt;/span&gt;];
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;uint8_t&lt;/span&gt; &lt;span style="color:#f92672"&gt;*&lt;/span&gt;p &lt;span style="color:#f92672"&gt;=&lt;/span&gt; (&lt;span style="color:#66d9ef"&gt;uint8_t&lt;/span&gt; &lt;span style="color:#f92672"&gt;*&lt;/span&gt;)&lt;span style="color:#f92672"&gt;&amp;amp;&lt;/span&gt;foo;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;buf[&lt;span style="color:#ae81ff"&gt;1&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#f92672"&gt;*&lt;/span&gt;p;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;buf[&lt;span style="color:#ae81ff"&gt;2&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#f92672"&gt;*&lt;/span&gt;(p &lt;span style="color:#f92672"&gt;+&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;1&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;使用移位&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;uint16_t&lt;/span&gt; foo &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;0x0066CCFF&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;uint8_t&lt;/span&gt; buf[&lt;span style="color:#ae81ff"&gt;8&lt;/span&gt;];
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;buf[&lt;span style="color:#ae81ff"&gt;1&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; foo &lt;span style="color:#f92672"&gt;&amp;gt;&amp;gt;&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;8&lt;/span&gt; &lt;span style="color:#f92672"&gt;&amp;amp;&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;0xFF&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;buf[&lt;span style="color:#ae81ff"&gt;2&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; foo &lt;span style="color:#f92672"&gt;&amp;amp;&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;0xFF&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;使用 union 联合体&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;uint16_t&lt;/span&gt; foo &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;0x0066CCFF&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;uint8_t&lt;/span&gt; buf[&lt;span style="color:#ae81ff"&gt;8&lt;/span&gt;];
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;union&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;{
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;float&lt;/span&gt; u16;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;uint8_t&lt;/span&gt; u8[&lt;span style="color:#ae81ff"&gt;2&lt;/span&gt;];
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;} u16_to_u8;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;u16_to_u8.u16 &lt;span style="color:#f92672"&gt;=&lt;/span&gt; foo;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;buf[&lt;span style="color:#ae81ff"&gt;1&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; u16_to_u8.u8[&lt;span style="color:#ae81ff"&gt;0&lt;/span&gt;];
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;buf[&lt;span style="color:#ae81ff"&gt;2&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; u16_to_u8.u8[&lt;span style="color:#ae81ff"&gt;1&lt;/span&gt;];
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;答案是：只有 2 答案是固定的（buf[1] = 0x0066，buf[2] = 0xCCFF）,而 1、3 都不一定。&lt;/p&gt;</description></item><item><title>操作证和电台执照</title><link>https://www.serialist.top/hugo/posts/3b321076/</link><pubDate>Sun, 24 Aug 2025 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/3b321076/</guid><description>&lt;h1 id="操作证和电台执照"&gt;操作证和电台执照&lt;/h1&gt;
+&lt;p&gt;为了和其他爱好者通联，你需要获得&lt;strong&gt;业余电台操作证&lt;/strong&gt;和&lt;strong&gt;业余电台执照&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;操作证和执照的作用可以类比驾驶证和车牌照：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;参加考试获得A、B、C类的操作证，就可以使用对应类别的电台（其他人的电台也可以，称为客席发射）&lt;/li&gt;
+&lt;li&gt;申请获得电台执照，你就可以获得呼号（相当于车牌照），可以使用这个电台和其他人通联。获得操作证的 HAM 可以使用你的电台，而你则是电台的负责人。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;个人申请执照的电台是“个人业余无线电台”，也存在集体业余无线电电台。清华、哈工大等高校均有集体电台，共同学使用。&lt;/p&gt;
+&lt;h2 id="业余电台操作证"&gt;业余电台操作证&lt;/h2&gt;
+&lt;p&gt;操作证分为三类，每一类别操作证都需要通过对应的考试才能获得，难度依次上升：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;A&lt;/strong&gt;类&lt;/p&gt;
+&lt;p&gt;可使用 144MHz（VHF）、435MHz（UHF） 等频率，最高可发射功率 25 瓦&lt;/p&gt;
+&lt;p&gt;新手可以考取的类别&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;B&lt;/strong&gt;类&lt;/p&gt;
+&lt;p&gt;可使用所有频率，短波频率发射功率最高 15 瓦&lt;/p&gt;
+&lt;p&gt;A 类通过 6 个月后才可以参加考试获得&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;C&lt;/strong&gt;类&lt;/p&gt;
+&lt;p&gt;可使用所有频率，发射功率最高 1000 瓦&lt;/p&gt;
+&lt;p&gt;在 B 类获得 2 年后才能获得&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A 类操作证考试一般在市级范围内举行，举办频率不同地区不一定。西安一般一年举行两次 A 类考试，在分别在 4 月份和 10 月份。&lt;/p&gt;
+&lt;h3 id="考试报名"&gt;考试报名&lt;/h3&gt;
+&lt;p&gt;在“智谱”APP和 CRAC 官网上可以报名大部分地区的考试。有的地区考试信息需要在其地方网站或微信公众号中获取（如北京、四川）。&lt;/p&gt;
+&lt;p&gt;如果你的城市没有适合你时间的考试，在全国任何地方考试都是可以的。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;下面以西安报名 A 类考试为例：&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;使用手机智谱 APP&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;下载打开智谱 APP&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;底部“特别入口“&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;选择“业余无线电爱好者”并进入&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;考试报名&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;新建报考&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;使用 CRAC 官网（www.crac.org.cn）&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;打开网站右下方 “能力验证”&lt;/li&gt;
+&lt;li&gt;点击 “考生入口”&lt;/li&gt;
+&lt;li&gt;注册并登录&lt;/li&gt;
+&lt;li&gt;在“考生服务”下的选择考试，选择对应场次&lt;/li&gt;
+&lt;li&gt;填写报名信息，保存&lt;/li&gt;
+&lt;li&gt;在报名时间点击 “正式上传”&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;即可看到考试场次，按照信息报名即可。&lt;/p&gt;
+&lt;p&gt;报名成功后，如果报名信息有问题，按照提示修改即可。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!TIP]&lt;/p&gt;</description></item><item><title>版本号</title><link>https://www.serialist.top/hugo/posts/b681fd0b/</link><pubDate>Sat, 16 Aug 2025 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/b681fd0b/</guid><description>&lt;h1 id="版本号"&gt;版本号&lt;/h1&gt;
+&lt;p&gt;版本号一般形如：&lt;code&gt;v1.2.3.20260101_alpha&lt;/code&gt;，它包括：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;前缀 vversion 版本的缩写。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;主版本号（v&lt;strong&gt;2&lt;/strong&gt;.1.3.20250412_alpha）&lt;/p&gt;
+&lt;p&gt;当功能模块有较大的变动，比如增加模块或是整体架构发生变化。此版本号由项目经理决定是否修改。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;副版本号（v2.&lt;strong&gt;1&lt;/strong&gt;.3.20250412_alpha）&lt;/p&gt;
+&lt;p&gt;当功能有一定的增加或变化，比如增加了对权限控制、增加自定义视图等功能。此版本号由项目经理决定是否修改。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;修订版本号（v2.1.&lt;strong&gt;3&lt;/strong&gt;.20250412_alpha）&lt;/p&gt;
+&lt;p&gt;般是 bug 修复或是一些小的变动，要经常发布修订版，时间间隔不限，修复一个严重的 bug 即可发布一个修订版。此版本号由项目经理决定是否修改。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;日期版本号（v2.1.3.&lt;strong&gt;20250412&lt;/strong&gt;_alpha）&lt;/p&gt;
+&lt;p&gt;用于记录修改项目的当前日期，每天对项目的修改都需要更改日期版本号。此版本号由开发人员决定是否修改。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;希腊字母版本号（v2.1.3.20250412_&lt;strong&gt;alpha&lt;/strong&gt;）&lt;/p&gt;
+&lt;p&gt;希腊字母版本号包括很多，常见的有：base、alpha、beta 、RC 、 release。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;base&lt;/p&gt;
+&lt;p&gt;基础框架版本。通常包括所有功能，但没有完整实现，只是做为整体的基础架构。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;alpha&lt;/p&gt;
+&lt;p&gt;内测版本，初级版本。此阶段以实现功能为主，通常只在开发者内部交流。该版本软件 bug 一般较多，是测试版。&lt;/p&gt;
+&lt;p&gt;测试人员提交 bug 经开发人员修改，发布给测试人员，此时可标注 alpha 版。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;beta&lt;/p&gt;
+&lt;p&gt;公测版本。该版本消除了严重错误，但还需要多次测试来进一步消除。&lt;/p&gt;
+&lt;p&gt;修改 bug 经测试人员确认发布到公网上，此时可标注 beta 版。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;RC&lt;/p&gt;
+&lt;p&gt;RC 是 release candidate 的缩写，是“发布候选版”。该版本已经相当成熟，基本不存在导致错误的 bug，与发行的正式版本相差无几。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;release&lt;/p&gt;
+&lt;p&gt;发行版，是“最终版本”。在一系列测试后，终归有一个正式版本，是最终交付用户的版本。有时也称标准版。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;原文链接：https://blog.csdn.net/qq_29974981/article/details/121008029&lt;/p&gt;</description></item><item><title>CSS 入门</title><link>https://www.serialist.top/hugo/posts/dcd9c7c5/</link><pubDate>Tue, 21 Jan 2025 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/dcd9c7c5/</guid><description>&lt;h1 id="css-入门"&gt;CSS 入门&lt;/h1&gt;
+&lt;h2 id="css是什么"&gt;CSS是什么&lt;/h2&gt;
+&lt;p&gt;CSS 定义了&lt;strong&gt;如何显示&lt;/strong&gt; HTML 元素。&lt;/p&gt;
+&lt;p&gt;因为多个样式定义可层叠为一个，所以叫层叠样式表（&lt;strong&gt;C&lt;/strong&gt;ascading &lt;strong&gt;S&lt;/strong&gt;tyle &lt;strong&gt;S&lt;/strong&gt;heets）。&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;CSS在&lt;a href="https://developer.mozilla.org/zh-CN/docs/Web/CSS"&gt;MDN&lt;/a&gt;上的定义：&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;层叠样式表&lt;/strong&gt;（Cascading Style Sheets，缩写为 &lt;strong&gt;CSS&lt;/strong&gt;）是一种样式表语言，用来描述 HTML 或 XML（包括如 SVG、MathML 或 XHTML 之类的 XML 分支语言）文档的呈现方式。CSS 描述了在屏幕、纸质、音频等其他媒体上的元素应该如何被渲染的问题。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="为什么用css"&gt;为什么用CSS&lt;/h2&gt;
+&lt;p&gt;CSS可以从HTML中&lt;strong&gt;分离出样式的定义&lt;/strong&gt;。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;浏览器（Netscape 和 Internet Explorer）&lt;strong&gt;曾&lt;/strong&gt;不断地向 HTML 规范中添加新的&lt;strong&gt;标签&lt;/strong&gt;和&lt;strong&gt;属性&lt;/strong&gt;（比如字体标签和颜色属性），使&lt;strong&gt;文档内容难以阅读&lt;/strong&gt;。HTML 4.0 中添加了样式，实现了&lt;strong&gt;内容&lt;/strong&gt;与&lt;strong&gt;表现&lt;/strong&gt;分离&lt;/li&gt;
+&lt;li&gt;外部样式表可以极大提高工作效率，只编辑一个 CSS 文档就可以改变所有页面的布局和外观&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="基本语法"&gt;基本语法&lt;/h2&gt;
+&lt;h3 id="规则集"&gt;规则集&lt;/h3&gt;
+&lt;p&gt;css的基本元素是&lt;strong&gt;规则集&lt;/strong&gt;（ruleset，简称为&lt;strong&gt;规则&lt;/strong&gt;）。一段css代码可以有多个规则。&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-css" data-lang="css"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;rule&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;rule&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;一条规则包括&lt;strong&gt;选择器&lt;/strong&gt;（selector）和&lt;strong&gt;声明&lt;/strong&gt;（declaration）。声明可以有多个。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;声明应在成对的大括号里（&lt;code&gt;{}&lt;/code&gt;）&lt;/li&gt;
+&lt;li&gt;在规则集里，声明要用分号（&lt;code&gt;;&lt;/code&gt;）分隔&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-css" data-lang="css"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;selector&lt;/span&gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#960050;background-color:#1e0010"&gt;declaration&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#960050;background-color:#1e0010"&gt;declaration&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;selector&lt;/span&gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#960050;background-color:#1e0010"&gt;declaration&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#960050;background-color:#1e0010"&gt;declaration&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;一个声明包括&lt;strong&gt;属性&lt;/strong&gt;（properties）和&lt;strong&gt;属性值&lt;/strong&gt;（property value）。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;属性与属性值要用冒号（&lt;code&gt;:&lt;/code&gt;）分隔&lt;/li&gt;
+&lt;li&gt;声明用分号（ ; ）结尾&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-css" data-lang="css"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;selector&lt;/span&gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; properties: property_value;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; properties: property_value;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f92672"&gt;selector&lt;/span&gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; properties: property_value;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; properties: property_value;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="注释"&gt;注释&lt;/h3&gt;
+&lt;p&gt;CSS的注释标注在 /* 和 */ 之间，可以换行。&lt;/p&gt;</description></item><item><title>hello world</title><link>https://www.serialist.top/hugo/posts/828c954d/</link><pubDate>Sat, 05 Oct 2024 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/828c954d/</guid><description>&lt;h1 id="welcome-to-serialists"&gt;Welcome to Serialist‘s!!!&lt;/h1&gt;
+&lt;p&gt;hello world&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="关于网站"&gt;关于网站&lt;/h2&gt;
+&lt;p&gt;虽然写的创建时间是 2024-10-05，但其实只有上面这两行是。这两行是整理电脑时，找到的 serialist.top 域名下的第一个 index.html。为了纪念就把这两行当作创建时间吧。&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-html" data-lang="html"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&amp;lt;&lt;span style="color:#f92672"&gt;h1&lt;/span&gt;&amp;gt;Welcome to Serialist‘s!!!&amp;lt;/&lt;span style="color:#f92672"&gt;h1&lt;/span&gt;&amp;gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&amp;lt;&lt;span style="color:#f92672"&gt;p&lt;/span&gt;&amp;gt;hello world&amp;lt;/&lt;span style="color:#f92672"&gt;p&lt;/span&gt;&amp;gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;国庆节期间没事做，于是学了点前端，注册了第一个域名，白嫖了服务器，于是部署了 nginx 随便写了一个页面上去。后来服务器过期了就搁置了。&lt;/p&gt;
+&lt;p&gt;隔年春，了解到 &lt;a href="https://www.mdui.org/zh-cn/"&gt;MDUI&lt;/a&gt; 组件库，想起网站胎死腹中，于是又写了一点垃圾放在 github page 上。但由于水平不足，加之不太会用 git 导致仓库很乱，最后再一次废弃了。&lt;/p&gt;
+&lt;p&gt;&lt;img alt="image-20260710185937978" loading="lazy" src="https://www.serialist.top/hugo/posts/828c954d/image-20260710185937978.png"&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;div style="text-align: center"&gt;网站小时候的照片&lt;/div&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;暑假间了解到 Markdown 和 tex，浅尝后发现自己做渲染有些麻烦，于是用了 MKdocs。博客框架建网站很友好，尤其是用的 python，因为我不太不想用 node。这时候也写了一些东西。&lt;/p&gt;
+&lt;p&gt;9 月左右了解到 &lt;a href="https://hongliu.icu"&gt;Hongliu&lt;/a&gt; 也开始做博客后，我打开了许久没动的网站，决心重构。好在 AI 大力支持，加之再次认真学习，最终进化成了现在单页面网站的样子。其实一开始不知道 SPA，只是希望更好地复用如导航栏、页脚这些部件，而内容都由 md 文档的前端渲染，结果最后就改成单页面了。&lt;/p&gt;
+&lt;p&gt;网站的具体历史已记不清，只剩下了留下的文档的创建时间，和 whois 上的域名记录。为了冒充老资历，且当网站创建在 24 年 10 月吧，不过真正复活是在重构之后。&lt;/p&gt;
+&lt;p&gt;之前的内容，有的还没放回来，而有的已经永远找不到了（泣）。&lt;/p&gt;
+&lt;h2 id="关于博客"&gt;关于博客&lt;/h2&gt;
+&lt;p&gt;Blog，也就是 weB-LOG，互联网日志。&lt;/p&gt;
+&lt;p&gt;博客是传统的、也是最原始的互联网自留地。我喜欢看博客，尤其喜欢技术、生活、旅游内容的。&lt;/p&gt;
+&lt;p&gt;博客里有最安静的思考。博客和公众号、视频频道、推特、微博相似，但没有推送机制和嘈杂的评论。他更像自言自语，像流浪瓶，即使是有评论功能的博客，也更像是带批注的书。&lt;/p&gt;
+&lt;p&gt;能读进书是能静下心思考的表现。能认真写博客、读博客，或许也是类似吧。如今，静下心思考的能力如此难能可贵，这也是做博客的意义之一吧。&lt;/p&gt;</description></item></channel></rss>

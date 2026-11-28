@@ -1,0 +1,92 @@
+<!doctype html><html lang=en dir=auto data-theme=auto><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name=robots content="index, follow"><title>c 与 cpp 混合编译 | Serialist's Blog</title><meta name=keywords content="编程语言"><meta name=description content='c 与 cpp 混合编译
+为什么不能直接编译
+必然不行，问题出现在编译的链接环节。
+
+
+cpp 中有 c 没有的语法，如类、模板等等
+
+
+cpp 有名字粉碎（name mangling）机制，和 c 编译器生成符号不同，这会导致链接（link）过程中出现 undefined symbol 等错误
+
+
+如 void foo(int);，会被 cpp 编译成类似 _Z4fooi 的名字
+
+
+而 c 语言编译 void foo(int); 后函数名还是 foo
+
+
+
+
+怎么办
+用 .hpp 文件定义 cpp 语言，而 .h 需要适配 c，这样可以分开表示
+在声明或 .h 中用 extern "C" 来转化所有需要通用的接口。
+extern "C" 用法：
+
+
+注意这个 "C" 是大写的 C
+
+
+单行语句写法：extern "C" void foo(int a);
+
+
+多行写法（一般写在 .h 中）：
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+/* 你的头文件声明代码 */
+
+#ifdef __cplusplus
+}
+#endif
+
+
+如果是你想让 C 语言的 .h 文件能在 C++ 中使用，你需要用在这个头文件中用 extern "C" 把整个代码都括起开，这样 .cpp 文件在 include 这个头文件时就可以把他识别成 C 代码。'><meta name=author content="Serialist"><link rel=canonical href=https://www.serialist.top/hugo/posts/fbeca571/><link crossorigin=anonymous href=/hugo/assets/css/stylesheet.5d5c6f9e272755df462c1c24d45bd01c20b7575effbe829627a6ba16edbc3b1e.css integrity="sha256-XVxvnicnVd9GLBwk1FvQHCC3V17/voKWJ6a6Fu28Ox4=" rel="preload stylesheet" as=style><link rel=icon href=https://www.serialist.top/hugo/favicon.ico><link rel=icon type=image/png sizes=16x16 href=https://www.serialist.top/hugo/favicon-16x16.png><link rel=icon type=image/png sizes=32x32 href=https://www.serialist.top/hugo/favicon-32x32.png><link rel=apple-touch-icon href=https://www.serialist.top/hugo/apple-touch-icon.png><link rel=mask-icon href=https://www.serialist.top/hugo/safari-pinned-tab.svg><meta name=theme-color content="#2e2e33"><meta name=msapplication-TileColor content="#2e2e33"><link rel=alternate hreflang=en href=https://www.serialist.top/hugo/posts/fbeca571/><noscript><style>#theme-toggle,.top-link{display:none}</style><style>@media(prefers-color-scheme:dark){:root{--theme:rgb(29, 30, 32);--entry:rgb(46, 46, 51);--primary:rgb(218, 218, 219);--secondary:rgb(155, 156, 157);--tertiary:rgb(65, 66, 68);--content:rgb(196, 196, 197);--code-block-bg:rgb(46, 46, 51);--code-bg:rgb(55, 56, 62);--border:rgb(51, 51, 51);color-scheme:dark}.list{background:var(--theme)}.toc{background:var(--entry)}}</style></noscript><script>localStorage.getItem("pref-theme")==="dark"?document.querySelector("html").dataset.theme="dark":localStorage.getItem("pref-theme")==="light"?document.querySelector("html").dataset.theme="light":window.matchMedia("(prefers-color-scheme: dark)").matches?document.querySelector("html").dataset.theme="dark":document.querySelector("html").dataset.theme="light"</script><meta property="og:url" content="https://www.serialist.top/hugo/posts/fbeca571/"><meta property="og:site_name" content="Serialist's Blog"><meta property="og:title" content="c 与 cpp 混合编译"><meta property="og:description" content='c 与 cpp 混合编译 为什么不能直接编译 必然不行，问题出现在编译的链接环节。
+cpp 中有 c 没有的语法，如类、模板等等
+cpp 有名字粉碎（name mangling）机制，和 c 编译器生成符号不同，这会导致链接（link）过程中出现 undefined symbol 等错误
+如 void foo(int);，会被 cpp 编译成类似 _Z4fooi 的名字
+而 c 语言编译 void foo(int); 后函数名还是 foo
+怎么办 用 .hpp 文件定义 cpp 语言，而 .h 需要适配 c，这样可以分开表示
+在声明或 .h 中用 extern "C" 来转化所有需要通用的接口。
+extern "C" 用法：
+注意这个 "C" 是大写的 C
+单行语句写法：extern "C" void foo(int a);
+多行写法（一般写在 .h 中）：
+#ifdef __cplusplus extern "C" { #endif /* 你的头文件声明代码 */ #ifdef __cplusplus } #endif 如果是你想让 C 语言的 .h 文件能在 C++ 中使用，你需要用在这个头文件中用 extern "C" 把整个代码都括起开，这样 .cpp 文件在 include 这个头文件时就可以把他识别成 C 代码。'><meta property="og:locale" content="zh_cn"><meta property="og:type" content="article"><meta property="article:section" content="posts"><meta property="article:published_time" content="2026-07-09T10:00:00+08:00"><meta property="article:modified_time" content="2026-07-09T10:00:00+08:00"><meta property="article:tag" content="编程语言"><meta name=twitter:card content="summary"><meta name=twitter:title content="c 与 cpp 混合编译"><meta name=twitter:description content='c 与 cpp 混合编译 为什么不能直接编译 必然不行，问题出现在编译的链接环节。
+cpp 中有 c 没有的语法，如类、模板等等
+cpp 有名字粉碎（name mangling）机制，和 c 编译器生成符号不同，这会导致链接（link）过程中出现 undefined symbol 等错误
+如 void foo(int);，会被 cpp 编译成类似 _Z4fooi 的名字
+而 c 语言编译 void foo(int); 后函数名还是 foo
+怎么办 用 .hpp 文件定义 cpp 语言，而 .h 需要适配 c，这样可以分开表示
+在声明或 .h 中用 extern "C" 来转化所有需要通用的接口。
+extern "C" 用法：
+注意这个 "C" 是大写的 C
+单行语句写法：extern "C" void foo(int a);
+多行写法（一般写在 .h 中）：
+#ifdef __cplusplus extern "C" { #endif /* 你的头文件声明代码 */ #ifdef __cplusplus } #endif 如果是你想让 C 语言的 .h 文件能在 C++ 中使用，你需要用在这个头文件中用 extern "C" 把整个代码都括起开，这样 .cpp 文件在 include 这个头文件时就可以把他识别成 C 代码。'><script type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Posts","item":"https://www.serialist.top/hugo/posts/"},{"@type":"ListItem","position":2,"name":"c 与 cpp 混合编译","item":"https://www.serialist.top/hugo/posts/fbeca571/"}]}</script><script type=application/ld+json>{"@context":"https://schema.org","@type":"BlogPosting","headline":"c 与 cpp 混合编译","name":"c 与 cpp 混合编译","description":"c 与 cpp 混合编译 为什么不能直接编译 必然不行，问题出现在编译的链接环节。\ncpp 中有 c 没有的语法，如类、模板等等\ncpp 有名字粉碎（name mangling）机制，和 c 编译器生成符号不同，这会导致链接（link）过程中出现 undefined symbol 等错误\n如 void foo(int);，会被 cpp 编译成类似 _Z4fooi 的名字\n而 c 语言编译 void foo(int); 后函数名还是 foo\n怎么办 用 .hpp 文件定义 cpp 语言，而 .h 需要适配 c，这样可以分开表示\n在声明或 .h 中用 extern \u0026quot;C\u0026quot; 来转化所有需要通用的接口。\nextern \u0026quot;C\u0026quot; 用法：\n注意这个 \u0026quot;C\u0026quot; 是大写的 C\n单行语句写法：extern \u0026quot;C\u0026quot; void foo(int a);\n多行写法（一般写在 .h 中）：\n#ifdef __cplusplus extern \u0026#34;C\u0026#34; { #endif /* 你的头文件声明代码 */ #ifdef __cplusplus } #endif 如果是你想让 C 语言的 .h 文件能在 C++ 中使用，你需要用在这个头文件中用 extern \u0026quot;C\u0026quot; 把整个代码都括起开，这样 .cpp 文件在 include 这个头文件时就可以把他识别成 C 代码。\n","keywords":["编程语言"],"articleBody":"c 与 cpp 混合编译 为什么不能直接编译 必然不行，问题出现在编译的链接环节。\ncpp 中有 c 没有的语法，如类、模板等等\ncpp 有名字粉碎（name mangling）机制，和 c 编译器生成符号不同，这会导致链接（link）过程中出现 undefined symbol 等错误\n如 void foo(int);，会被 cpp 编译成类似 _Z4fooi 的名字\n而 c 语言编译 void foo(int); 后函数名还是 foo\n怎么办 用 .hpp 文件定义 cpp 语言，而 .h 需要适配 c，这样可以分开表示\n在声明或 .h 中用 extern \"C\" 来转化所有需要通用的接口。\nextern \"C\" 用法：\n注意这个 \"C\" 是大写的 C\n单行语句写法：extern \"C\" void foo(int a);\n多行写法（一般写在 .h 中）：\n#ifdef __cplusplus extern \"C\" { #endif /* 你的头文件声明代码 */ #ifdef __cplusplus } #endif 如果是你想让 C 语言的 .h 文件能在 C++ 中使用，你需要用在这个头文件中用 extern \"C\" 把整个代码都括起开，这样 .cpp 文件在 include 这个头文件时就可以把他识别成 C 代码。\n如果你想让 C++ 中的一部分代码能用在 C，在这部分代码前同样加 extern \"C\" 就可以了。但是你无法将 class 等强行变成 C 语言。\nextern \"C\" int Foo(void){ // 正常的 C++ 代码 } 上面这个函数就可以被 C 语言用了（例如嵌入式用 freertos 时，你想用 C++ 写任务函数，这样就可以用了）\n另外，C++ 某个变量或函数要是兼容 C，也要把 extern \"C\" 写到他的函数实现，他的所有声明也要有，总之一处用处处用，他在所有定义都要用 extern \"C\"\n为什么我给C的头文件也要写 extern\"C\"？因为include不管你是什么文件，他的原理是复制，详见编译过程的宏处理阶段。\n另外 .h 好多 C++ 也在用，所以你并不知道 .h 是谁的头文件。我还是倾向于把 C++ 的头文件写成 .hpp。\nvscode 感觉C和C++在一起用时，会有很多奇怪的问题，例如静态语法检查会报错，大概是vsc抽风罢（？）\n","wordCount":"140","inLanguage":"en","datePublished":"2026-07-09T10:00:00+08:00","dateModified":"2026-07-09T10:00:00+08:00","author":{"@type":"Person","name":"Serialist"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.serialist.top/hugo/posts/fbeca571/"},"publisher":{"@type":"Organization","name":"Serialist's Blog","logo":{"@type":"ImageObject","url":"https://www.serialist.top/hugo/favicon.ico"}}}</script></head><body id=top><header class=header><nav class=header-nav><div class=logo><a href=https://www.serialist.top/hugo/ accesskey=h title="Serialist's Blog (Alt + H)">Serialist's Blog</a><div class=logo-switches><button id=theme-toggle class=theme-toggle accesskey=t title="(Alt + T)" aria-label="Toggle theme">
+<svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+<svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button></div></div><ul id=menu class=menu><li><a href=https://www.serialist.top/hugo/ title=首页><span>首页</span></a></li><li><a href=https://www.serialist.top/hugo/about/ title=关于><span>关于</span></a></li><li><a href=https://www.serialist.top/hugo/tags/ title=标签><span>标签</span></a></li><li><a href=https://www.serialist.top/hugo/categories/ title=分类><span>分类</span></a></li><li><a href=https://www.serialist.top/hugo/archives/ title=归档><span>归档</span></a></li><li><a href=https://www.serialist.top/hugo/search/ title="搜索 (Alt + /)" accesskey=/><span>搜索</span></a></li></ul></nav></header><main class=main><article class=post-single><header class=post-header><nav class=breadcrumbs role=navigation aria-label=Breadcrumb><a href=/hugo/>Home</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg>
+<a href=/hugo/posts/>Posts</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg></nav><h1 class="post-title entry-hint-parent">c 与 cpp 混合编译</h1><div class=post-meta><span title=2026-07-09T10:00:00+08:00>July 9, 2026</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>140 words</span>&nbsp;·&nbsp;<span>Serialist</span></div></header><details class=toc><summary accesskey=c title="(Alt + C)"><span class=title>Table of Contents</span></summary><div class=inner><nav id=TableOfContents><ul><li><a href=#为什么不能直接编译>为什么不能直接编译</a></li><li><a href=#怎么办>怎么办</a></li><li><a href=#vscode>vscode</a></li></ul></nav></div></details><div class="post-content md-content"><h1 id=c-与-cpp-混合编译>c 与 cpp 混合编译<a hidden class=anchor aria-hidden=true href=#c-与-cpp-混合编译>#</a></h1><h2 id=为什么不能直接编译>为什么不能直接编译<a hidden class=anchor aria-hidden=true href=#为什么不能直接编译>#</a></h2><p>必然不行，问题出现在编译的链接环节。</p><ol><li><p>cpp 中有 c 没有的语法，如类、模板等等</p></li><li><p>cpp 有<strong>名字粉碎</strong>（name mangling）机制，和 c 编译器生成符号不同，这会导致链接（link）过程中出现 <code>undefined symbol</code> 等错误</p><ul><li><p>如 <code>void foo(int);</code>，会被 cpp 编译成类似 <code>_Z4fooi</code> 的名字</p></li><li><p>而 c 语言编译 <code>void foo(int);</code> 后函数名还是 <code>foo</code></p></li></ul></li></ol><h2 id=怎么办>怎么办<a hidden class=anchor aria-hidden=true href=#怎么办>#</a></h2><p>用 <code>.hpp</code> 文件定义 cpp 语言，而 <code>.h</code> 需要适配 c，这样可以分开表示</p><p>在声明或 <code>.h</code> 中用 <code>extern "C"</code> 来转化所有需要通用的接口。</p><p><code>extern "C"</code> 用法：</p><ol><li><p>注意这个 <code>"C"</code> 是大写的 C</p></li><li><p>单行语句写法：<code>extern "C" void foo(int a);</code></p></li><li><p>多行写法（一般写在 .h 中）：</p><div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none><code class=language-c data-lang=c><span style=display:flex><span><span style=color:#75715e>#ifdef __cplusplus
+</span></span></span><span style=display:flex><span><span style=color:#66d9ef>extern</span> <span style=color:#e6db74>&#34;C&#34;</span>
+</span></span><span style=display:flex><span>{
+</span></span><span style=display:flex><span><span style=color:#75715e>#endif
+</span></span></span><span style=display:flex><span>
+</span></span><span style=display:flex><span><span style=color:#75715e>/* 你的头文件声明代码 */</span>
+</span></span><span style=display:flex><span>
+</span></span><span style=display:flex><span><span style=color:#75715e>#ifdef __cplusplus
+</span></span></span><span style=display:flex><span>}
+</span></span><span style=display:flex><span><span style=color:#75715e>#endif
+</span></span></span></code></pre></div></li></ol><p>如果是你想让 C 语言的 .h 文件能在 C++ 中使用，你需要用在这个头文件中用 <code>extern "C"</code> 把整个代码都括起开，这样 <code>.cpp</code> 文件在 include 这个头文件时就可以把他识别成 C 代码。</p><p>如果你想让 C++ 中的一部分代码能用在 C，在这部分代码前同样加 <code>extern "C"</code> 就可以了。但是你无法将 class 等强行变成 C 语言。</p><div class=highlight><pre tabindex=0 style=color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none><code class=language-cpp data-lang=cpp><span style=display:flex><span><span style=color:#66d9ef>extern</span> <span style=color:#e6db74>&#34;C&#34;</span> <span style=color:#66d9ef>int</span> Foo(<span style=color:#66d9ef>void</span>){
+</span></span><span style=display:flex><span>    <span style=color:#75715e>// 正常的 C++ 代码
+</span></span></span><span style=display:flex><span>}
+</span></span></code></pre></div><p>上面这个函数就可以被 C 语言用了（例如嵌入式用 freertos 时，你想用 C++ 写任务函数，这样就可以用了）</p><p>另外，C++ 某个变量或函数要是兼容 C，也要把 <code>extern "C"</code> 写到他的函数实现，他的所有声明也要有，总之一处用处处用，他在所有定义都要用 <code>extern "C"</code></p><blockquote><p>为什么我给C的头文件也要写 <code>extern"C"</code>？因为include不管你是什么文件，他的原理是复制，详见编译过程的宏处理阶段。</p><p>另外 <code>.h</code> 好多 C++ 也在用，所以你并不知道 <code>.h</code> 是谁的头文件。我还是倾向于把 C++ 的头文件写成 <code>.hpp</code>。</p></blockquote><h2 id=vscode>vscode<a hidden class=anchor aria-hidden=true href=#vscode>#</a></h2><p>感觉C和C++在一起用时，会有很多奇怪的问题，例如静态语法检查会报错，大概是vsc抽风罢（？）</p></div><footer class=post-footer><ul class=post-tags><li><a href=https://www.serialist.top/hugo/tags/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80/>编程语言</a></li></ul><nav class=paginav><a class=prev href=https://www.serialist.top/hugo/posts/04db06ca/><span class=title>« Prev</span>
+<span>深圳八月夏</span>
+</a><a class=next href=https://www.serialist.top/hugo/posts/32200a32/><span class=title>Next »</span>
+<span>constexpr 和 inline</span></a></nav></footer></article></main><footer class=footer><span>&copy; 2026 <a href=https://www.serialist.top/hugo/>Serialist's Blog</a></span> ·
+<span>Powered by
+<a href="https://gohugo.io/?utm_source=papermod" rel=noopener target=_blank>Hugo</a> &
+<a href=https://github.com/adityatelange/hugo-PaperMod/ rel=noopener target=_blank>PaperMod</a></span></footer><a href=#top id=top-link class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey=g><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up"><polyline points="17 11 12 6 7 11"/><polyline points="17 18 12 13 7 18"/></svg>
+</a><script>let menu=document.getElementById("menu");if(menu){const e=localStorage.getItem("menu-scroll-position");e&&(menu.scrollLeft=parseInt(e,10));let t;menu.addEventListener("scroll",function(){clearTimeout(t),t=setTimeout(function(){localStorage.setItem("menu-scroll-position",menu.scrollLeft)},150)},{passive:!0})}document.querySelectorAll('a[href^="#"]').forEach(e=>{e.addEventListener("click",function(e){e.preventDefault();var n=this.getAttribute("href").substr(1);const t=document.querySelector(`[id='${decodeURIComponent(n)}']`);window.matchMedia("(prefers-reduced-motion: reduce)").matches?t.scrollIntoView():t.scrollIntoView({behavior:"smooth"}),t.tabIndex<0&&!t.hasAttribute("tabindex")&&t.setAttribute("tabindex","-1"),t.focus({preventScroll:!0}),n==="top"?history.replaceState(null,null," "):history.pushState(null,null,`#${n}`)})})</script><script>var toplink=document.getElementById("top-link"),scrollTicking=!1;window.addEventListener("scroll",function(){if(scrollTicking)return;scrollTicking=!0,requestAnimationFrame(function(){const e=window.innerHeight,t=document.body.scrollTop>e||document.documentElement.scrollTop>e;toplink.classList.toggle("hidden",!t),scrollTicking=!1})},{passive:!0})</script><script>document.getElementById("theme-toggle").addEventListener("click",()=>{const e=document.querySelector("html");e.dataset.theme==="dark"?(e.dataset.theme="light",localStorage.setItem("pref-theme","light")):(e.dataset.theme="dark",localStorage.setItem("pref-theme","dark"))})</script><script>document.querySelectorAll("pre > code").forEach(e=>{const n=e.parentNode.parentNode,t=document.createElement("button");t.classList.add("copy-code"),t.innerHTML="copy";function s(){t.innerHTML="copied!",setTimeout(()=>{t.innerHTML="copy"},2e3)}t.addEventListener("click",t=>{if("clipboard"in navigator){navigator.clipboard.writeText(e.textContent),s();return}const n=document.createRange();n.selectNodeContents(e);const o=window.getSelection();o.removeAllRanges(),o.addRange(n);try{document.execCommand("copy"),s()}catch{}o.removeRange(n)}),n.classList.contains("highlight")?n.appendChild(t):n.parentNode.firstChild==n||(e.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName=="TABLE"?e.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(t):e.parentNode.appendChild(t))})</script></body></html>

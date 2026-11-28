@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>算法 on Serialist's Blog</title><link>https://www.serialist.top/hugo/tags/%E7%AE%97%E6%B3%95/</link><description>Recent content in 算法 on Serialist's Blog</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Thu, 09 Jul 2026 10:00:00 +0800</lastBuildDate><atom:link href="https://www.serialist.top/hugo/tags/%E7%AE%97%E6%B3%95/index.xml" rel="self" type="application/rss+xml"/><item><title>卡尔曼滤波</title><link>https://www.serialist.top/hugo/posts/dbe1869a/</link><pubDate>Mon, 06 Jul 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/dbe1869a/</guid><description>&lt;h1 style="text-align: center;"&gt;卡尔曼滤波&lt;/h1&gt;
+&lt;p&gt;卡尔曼是一种递归、考虑噪声后的最优估计的、状态观测器。&lt;/p&gt;
+&lt;p&gt;卡尔曼滤波可以去除噪声，通过动态融合预测和测量的信息，实现对系统真实状态的估计。&lt;/p&gt;
+&lt;p&gt;应用范围：信号处理、导航与定位（如GPS轨迹优化）、机器人控制、传感器数据融合等。&lt;/p&gt;
+&lt;p&gt;基本工作原理：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;用之前数据预测下个数据（基于系统模型的预测）&lt;/li&gt;
+&lt;li&gt;比对测量值和预测值（计算两者的偏差）&lt;/li&gt;
+&lt;li&gt;根据比对结果，按比例综合预测值和测量值，得出结果（通过动态权重调整，权衡预测与测量的可信度）&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 style = "text-align: center"&gt;前置知识&lt;/h2&gt;
+&lt;hr&gt;
+&lt;h3 id="状态状态转移方程"&gt;状态、状态转移方程&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;状态&lt;/strong&gt;，系统某时刻属性。如运动小车的状态，可以是位移、速度、加速度、牵引力等。这些变量综合一起，就是状态，一般表示为向量,记为 ${\mathbf{x}}$。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;状态转移方程&lt;/strong&gt;，是状态从上一刻到下一刻的关系，体现为函数。转移体现在用上个状态，得出下个状态。如 ${x = x_0 + vt}$ 就是一种简单的状态转移方程。状态转移方程常用矩阵和向量表示，简化计算，标准形式为 ${ {x}&lt;em&gt;k = {F} {x}&lt;/em&gt;{k-1} + {G} {u}_{k-1} }$，其中 ${\mathbf{F}_k }$是状态转移矩阵,${ \mathbf{B}_k }$是控制输入矩阵，${ \mathbf{u}_k }$是控制输入（如小车的牵引力）。&lt;/p&gt;
+&lt;h3 id="估计"&gt;估计&lt;/h3&gt;
+&lt;p&gt;测量某个值时，总会有噪声，可能来自环境中不可预测的随机干扰，也可能来自我们没有考虑到的变量。&lt;/p&gt;
+&lt;p&gt;我们想知道某个量的真实值，让噪声的影响最小。这个过程就是估计。&lt;/p&gt;
+&lt;p&gt;估计的本质是&lt;strong&gt;最优化问题&lt;/strong&gt;。&lt;/p&gt;
+&lt;h3 id="协方差"&gt;协方差&lt;/h3&gt;
+&lt;p&gt;协方差，衡量两个变量&lt;strong&gt;线性关系&lt;/strong&gt;的强度（和方向）。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;定义&lt;/strong&gt;：有随机变量 $X, Y$，共 n 组，有“残差” $e(X) = X - \bar X$，同理有 $e(Y)$。协方差为：
+$$
+cov(X,Y) = \frac 1 {n-1} \sum (e(X) \cdot e(Y))
+$$&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;大小：线性相关强度，越大越线性相关&lt;/li&gt;
+&lt;li&gt;正负：正数正相关，负数负相关&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 style = "text-align: center"&gt;卡尔曼滤波&lt;/h2&gt;
+&lt;hr&gt;
+&lt;p&gt;卡尔曼滤波主要分两个部分，预测和更新，通过递归迭代实现对动态系统状态的持续优化估计。&lt;/p&gt;</description></item></channel></rss>

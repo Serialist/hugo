@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>编程语言 on Serialist's Blog</title><link>https://www.serialist.top/hugo/categories/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80/</link><description>Recent content in 编程语言 on Serialist's Blog</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Thu, 09 Jul 2026 10:00:00 +0800</lastBuildDate><atom:link href="https://www.serialist.top/hugo/categories/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80/index.xml" rel="self" type="application/rss+xml"/><item><title>c 与 cpp 混合编译</title><link>https://www.serialist.top/hugo/posts/fbeca571/</link><pubDate>Thu, 09 Jul 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/fbeca571/</guid><description>&lt;h1 id="c-与-cpp-混合编译"&gt;c 与 cpp 混合编译&lt;/h1&gt;
+&lt;h2 id="为什么不能直接编译"&gt;为什么不能直接编译&lt;/h2&gt;
+&lt;p&gt;必然不行，问题出现在编译的链接环节。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;cpp 中有 c 没有的语法，如类、模板等等&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;cpp 有&lt;strong&gt;名字粉碎&lt;/strong&gt;（name mangling）机制，和 c 编译器生成符号不同，这会导致链接（link）过程中出现 &lt;code&gt;undefined symbol&lt;/code&gt; 等错误&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;如 &lt;code&gt;void foo(int);&lt;/code&gt;，会被 cpp 编译成类似 &lt;code&gt;_Z4fooi&lt;/code&gt; 的名字&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;而 c 语言编译 &lt;code&gt;void foo(int);&lt;/code&gt; 后函数名还是 &lt;code&gt;foo&lt;/code&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="怎么办"&gt;怎么办&lt;/h2&gt;
+&lt;p&gt;用 &lt;code&gt;.hpp&lt;/code&gt; 文件定义 cpp 语言，而 &lt;code&gt;.h&lt;/code&gt; 需要适配 c，这样可以分开表示&lt;/p&gt;
+&lt;p&gt;在声明或 &lt;code&gt;.h&lt;/code&gt; 中用 &lt;code&gt;extern &amp;quot;C&amp;quot;&lt;/code&gt; 来转化所有需要通用的接口。&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;extern &amp;quot;C&amp;quot;&lt;/code&gt; 用法：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;注意这个 &lt;code&gt;&amp;quot;C&amp;quot;&lt;/code&gt; 是大写的 C&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;单行语句写法：&lt;code&gt;extern &amp;quot;C&amp;quot; void foo(int a);&lt;/code&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;多行写法（一般写在 .h 中）：&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#ifdef __cplusplus
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;extern&lt;/span&gt; &lt;span style="color:#e6db74"&gt;&amp;#34;C&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;{
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#endif
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;/* 你的头文件声明代码 */&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#ifdef __cplusplus
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#endif
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;如果是你想让 C 语言的 .h 文件能在 C++ 中使用，你需要用在这个头文件中用 &lt;code&gt;extern &amp;quot;C&amp;quot;&lt;/code&gt; 把整个代码都括起开，这样 &lt;code&gt;.cpp&lt;/code&gt; 文件在 include 这个头文件时就可以把他识别成 C 代码。&lt;/p&gt;</description></item><item><title>constexpr 和 inline</title><link>https://www.serialist.top/hugo/posts/32200a32/</link><pubDate>Thu, 09 Jul 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/32200a32/</guid><description>&lt;h1 id="constexpr-和-inline"&gt;constexpr 和 inline&lt;/h1&gt;
+&lt;h2 id="inline"&gt;inline&lt;/h2&gt;
+&lt;p&gt;inline作用有二：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;链接可重复（首要）：允许函数定义多次，但会合并为一个，避免重定义&lt;/li&gt;
+&lt;li&gt;内联展开提示（次要）：建议编译器内联展开，也就是直接把函数嵌入到调用处&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;inline使用场景：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;可重复实现：实现在h，hpp的函数，如果类方法，或直接写进去的函数&lt;/p&gt;
+&lt;p&gt;（实现在hpp的类里的函数，默认带inline）&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c++" data-lang="c++"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;/// @file foo.hpp
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#pragma once
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;class&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;Foo&lt;/span&gt;{
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; x;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#75715e"&gt;// 这个构造函数默认inline
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; Foo(&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; x){
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;this&lt;/span&gt;&lt;span style="color:#f92672"&gt;-&amp;gt;&lt;/span&gt;x &lt;span style="color:#f92672"&gt;=&lt;/span&gt; x;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; }
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#75715e"&gt;// 类里实现的函数，默认 inline，可省
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;inline&lt;/span&gt; &lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;Bar&lt;/span&gt;(&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; y){
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; x &lt;span style="color:#f92672"&gt;*&lt;/span&gt; y;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; }
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;// 全局函数，默认没有 inline，不加 inline 会报错
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;inline&lt;/span&gt; &lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;Bar&lt;/span&gt;(&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; x, &lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; y){
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; x &lt;span style="color:#f92672"&gt;*&lt;/span&gt; y;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;// 若是模板，编译器会自己 inline，可省
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;template&lt;/span&gt;&lt;span style="color:#f92672"&gt;&amp;lt;&lt;/span&gt;&lt;span style="color:#66d9ef"&gt;typename&lt;/span&gt; T&lt;span style="color:#f92672"&gt;&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;T Qux(T a, T b){
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; a &lt;span style="color:#f92672"&gt;*&lt;/span&gt; b;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;内联函数用，但inline只是建议编译器，实际未必展开，如果开优化&lt;code&gt;-O&lt;/code&gt;了不inline也可能展开（所以只是建议，选择权在编译器）&lt;/p&gt;</description></item><item><title>编译器关键字</title><link>https://www.serialist.top/hugo/posts/64c824f1/</link><pubDate>Thu, 09 Jul 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/64c824f1/</guid><description>&lt;h1 id="编译器关键字"&gt;编译器关键字&lt;/h1&gt;
+&lt;p&gt;各种编译器会自己定义一些关键字，他们不是标准语法（c99、c++11）中的，而是编译器自己的一些编译和优化操作。&lt;/p&gt;
+&lt;h2 id="字节对齐"&gt;字节对齐&lt;/h2&gt;
+&lt;p&gt;在嵌入式开发中，内存对齐（Alignment）与打包（Packing）是决定数据结构在内存中如何排列的关键。理解 &lt;code&gt;pragma pack&lt;/code&gt; 和 &lt;code&gt;attribute((packed))&lt;/code&gt; 的区别，以及 C99/C++11 对其的支持，是编写底层驱动（如 CAN 协议解析）的基础。&lt;/p&gt;
+&lt;p&gt;虽然它们的目的相同（取消对齐，使结构体大小紧凑），但它们的生效范围和行为有显著区别。&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;strong&gt;特性&lt;/strong&gt;&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;#pragma pack(n)&lt;/strong&gt;&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;&lt;strong&gt;attribute&lt;/strong&gt;((packed))&lt;/strong&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;生效范围&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;对其后&lt;strong&gt;所有&lt;/strong&gt;声明的结构体生效，直到遇到 &lt;code&gt;pack()&lt;/code&gt; 或文件结束。&lt;/td&gt;
+&lt;td&gt;仅对&lt;strong&gt;标记该属性的&lt;/strong&gt;特定结构体或成员生效。&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;标准兼容性&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;主要是编译器扩展（MSVC, GCC, Clang 等均支持）。&lt;/td&gt;
+&lt;td&gt;GCC 和 Clang 特有扩展，MSVC 不支持此写法。&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;strong&gt;行为逻辑&lt;/strong&gt;&lt;/td&gt;
+&lt;td&gt;设置最大对齐边界为 &lt;code&gt;n&lt;/code&gt; 字节。&lt;/td&gt;
+&lt;td&gt;强制取消所有成员的填充（Padding）。&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;举例：&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#pragma pack(1)
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;struct&lt;/span&gt; Foo{
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;uint8_t&lt;/span&gt; a;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;uint16_t&lt;/span&gt; b;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;uint32_t&lt;/span&gt; c;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;};
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#pragma pack()
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol&gt;
+&lt;li&gt;加 &lt;code&gt;pack&lt;/code&gt;，一个 Foo 占 7 byte；如果不加，按照4字节对齐，就会占 12 byte&lt;/li&gt;
+&lt;li&gt;用完之后记得用 &lt;code&gt;#pragma pack()&lt;/code&gt; 来还原默认对齐，否则所有引用了这个头文件的地方，都会变成 &lt;code&gt;pack(1)&lt;/code&gt;。对于不是一字节对齐的，这样做可能导致内存的读写速度很慢&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="防止头文件重复编译"&gt;防止头文件重复编译&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#pragma once
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;效果和 ifdef 效果一样&lt;/p&gt;</description></item><item><title>奇淫巧技 in C</title><link>https://www.serialist.top/hugo/posts/d1b1051f/</link><pubDate>Sun, 12 Apr 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/d1b1051f/</guid><description>&lt;h1 id="奇淫巧技-in-c"&gt;奇淫巧技 in C&lt;/h1&gt;
+&lt;blockquote&gt;
+&lt;p&gt;其实只是一些语法糖，并不是奇淫巧技。但不能因为重心放在研究语法技巧，而遗忘真正的事情。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="c99-复合字面量"&gt;C99 复合字面量&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;void&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;foo&lt;/span&gt;(&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; data[&lt;span style="color:#ae81ff"&gt;4&lt;/span&gt;]);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;void&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;bar&lt;/span&gt;(){
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#a6e22e"&gt;foo&lt;/span&gt;((&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt;[&lt;span style="color:#ae81ff"&gt;4&lt;/span&gt;]){&lt;span style="color:#ae81ff"&gt;1000&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#ae81ff"&gt;2000&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#ae81ff"&gt;1000&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#ae81ff"&gt;0&lt;/span&gt;});
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;复合，指可用于数组、结构体。结构体可以指定成员（参考下面）&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;C99 特性。不过现在环境都支持 C99 吧&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;本质是创建匿名变量，其实可以用类似&lt;code&gt;int *a=(int[4]{1, 2, 3, 4}&lt;/code&gt;来当变量使，但是及其不建议，当临时变量用就行&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;下面这种写法是不行的：&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; a[&lt;span style="color:#ae81ff"&gt;4&lt;/span&gt;];
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;a&lt;span style="color:#f92672"&gt;=&lt;/span&gt;(&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt;[&lt;span style="color:#ae81ff"&gt;4&lt;/span&gt;]{&lt;span style="color:#ae81ff"&gt;1&lt;/span&gt;, &lt;span style="color:#ae81ff"&gt;2&lt;/span&gt;, &lt;span style="color:#ae81ff"&gt;3&lt;/span&gt;, &lt;span style="color:#ae81ff"&gt;4&lt;/span&gt;};
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;但结构体可以&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;typedef&lt;/span&gt; &lt;span style="color:#66d9ef"&gt;struct&lt;/span&gt; {&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; a; &lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; b} &lt;span style="color:#66d9ef"&gt;foo_t&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;foo_t&lt;/span&gt; foo;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;foo &lt;span style="color:#f92672"&gt;=&lt;/span&gt; {&lt;span style="color:#ae81ff"&gt;1&lt;/span&gt;, &lt;span style="color:#ae81ff"&gt;2&lt;/span&gt;};
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;但结构体可以变量互相赋值，但数组不行。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;一般用于创建字面量&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;a href="https://zhuanlan.zhihu.com/p/385523590"&gt; C语言复合字面量应该如何使用？ - 知乎&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="c99指定初始化器designated-initializers"&gt;C99：指定初始化器（Designated Initializers）&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;struct&lt;/span&gt; foo{
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; a;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;float&lt;/span&gt; b;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;char&lt;/span&gt; c;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;};
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;void&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;bar&lt;/span&gt;(){
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;struct&lt;/span&gt; foo x &lt;span style="color:#f92672"&gt;=&lt;/span&gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; .a &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;114&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; .b &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;51.4f&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; .c &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#e6db74"&gt;&amp;#39;f&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; };
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; y[&lt;span style="color:#ae81ff"&gt;4&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; [&lt;span style="color:#ae81ff"&gt;0&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;0&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; [&lt;span style="color:#ae81ff"&gt;1&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;7&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; [&lt;span style="color:#ae81ff"&gt;2&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;2&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; [&lt;span style="color:#ae81ff"&gt;3&lt;/span&gt;] &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;1&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; }
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol&gt;
+&lt;li&gt;用 &lt;code&gt;.成员名&lt;/code&gt; （结构体）或&lt;code&gt;[index]&lt;/code&gt;（数组）指定赋值&lt;/li&gt;
+&lt;li&gt;可不按顺序&lt;/li&gt;
+&lt;li&gt;未赋值，自动赋值 0 / 空值&lt;/li&gt;
+&lt;li&gt;仅能初始化，运行中不能这样&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="字符串字面量拼接"&gt;字符串字面量拼接&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;char&lt;/span&gt; &lt;span style="color:#f92672"&gt;*&lt;/span&gt;s &lt;span style="color:#f92672"&gt;=&lt;/span&gt; &lt;span style="color:#e6db74"&gt;&amp;#34;aaa&amp;#34;&amp;#34;bbb&amp;#34;&lt;/span&gt;; &lt;span style="color:#75715e"&gt;// &amp;#34;aaabbb&amp;#34;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;// ======== usage ========
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#define VERSION &amp;#34;v1.2.0&amp;#34;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#define DEVICE &amp;#34;STM32H723&amp;#34;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#a6e22e"&gt;foo&lt;/span&gt;(&lt;span style="color:#e6db74"&gt;&amp;#34;version: &amp;#34;&lt;/span&gt; VERSION &lt;span style="color:#e6db74"&gt;&amp;#34;, device: &amp;#34;&lt;/span&gt; DEVICE);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;// 相当于 foo(&amp;#34;version: v1.2.0, device: STM32H723&amp;#34;);
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;ol&gt;
+&lt;li&gt;仅用于字面量字符串，也就是常量（const 不行）才可以，变量不行&lt;/li&gt;
+&lt;li&gt;很老的特性，古代就可以用了，但是似乎平常用的很少&lt;/li&gt;
+&lt;li&gt;C99 之前就可以用，但是 C99 才允许普通字符串 + 宽字符串（如 &lt;code&gt;&amp;quot;abc&amp;quot; L&amp;quot;def&amp;quot;&lt;/code&gt;）&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>模、余数、取整</title><link>https://www.serialist.top/hugo/posts/b68bdea0/</link><pubDate>Fri, 06 Feb 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/b68bdea0/</guid><description>&lt;h1 id="模余数取整"&gt;模、余数、取整&lt;/h1&gt;
+&lt;h2 id="取整"&gt;取整&lt;/h2&gt;
+&lt;p&gt;取模包括很多种。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;floor 向下取整（数学符号：$\lfloor x \rfloor$）&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;floor(3.14) = 3
+floor(-3.14) = -4
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;ceil 向上取整（数学符号：$\lceil x \rceil$）&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;ceil(3.14) = 4
+ceil(-3.14) = -3
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;round 四舍五入（你会的）&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;trunc 截断取整：直接抛弃小数部分&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;trunc(3.14) = 3
+trunc(-3.14) = -3
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="模和余数"&gt;模和余数&lt;/h2&gt;
+&lt;p&gt;数论中，求余数（remainder）和取模运算（mod）是完全相同的：
+$$
+remainder = a \mod b = a - b \lfloor \frac ab \rfloor
+$$
+编程实现应当为：&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;a - b * floor(a / b)
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;但是在编程语言中的实现却不是这样。&lt;/p&gt;
+&lt;p&gt;C 语言 math 库的 fmod 函数，实际相当于：&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;a - b * trunc(a / b)
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;另一个 remainder 函数，相当于：&lt;/p&gt;</description></item></channel></rss>

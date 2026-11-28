@@ -1,0 +1,85 @@
+<!doctype html><html lang=en dir=auto data-theme=auto><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name=robots content="index, follow"><title>模、余数、取整 | Serialist's Blog</title><meta name=keywords content="编程语言"><meta name=description content="模、余数、取整
+取整
+取模包括很多种。
+
+
+floor 向下取整（数学符号：$\lfloor x \rfloor$）
+floor(3.14) = 3
+floor(-3.14) = -4
+
+
+ceil 向上取整（数学符号：$\lceil x \rceil$）
+ceil(3.14) = 4
+ceil(-3.14) = -3
+
+
+round 四舍五入（你会的）
+
+
+trunc 截断取整：直接抛弃小数部分
+trunc(3.14) = 3
+trunc(-3.14) = -3
+
+
+模和余数
+数论中，求余数（remainder）和取模运算（mod）是完全相同的：
+$$
+remainder = a \mod b = a - b \lfloor \frac ab \rfloor
+$$
+编程实现应当为：
+a - b * floor(a / b)
+但是在编程语言中的实现却不是这样。
+C 语言 math 库的 fmod 函数，实际相当于：
+a - b * trunc(a / b)
+另一个 remainder 函数，相当于："><meta name=author content="Serialist"><link rel=canonical href=https://www.serialist.top/hugo/posts/b68bdea0/><link crossorigin=anonymous href=/hugo/assets/css/stylesheet.5d5c6f9e272755df462c1c24d45bd01c20b7575effbe829627a6ba16edbc3b1e.css integrity="sha256-XVxvnicnVd9GLBwk1FvQHCC3V17/voKWJ6a6Fu28Ox4=" rel="preload stylesheet" as=style><link rel=icon href=https://www.serialist.top/hugo/favicon.ico><link rel=icon type=image/png sizes=16x16 href=https://www.serialist.top/hugo/favicon-16x16.png><link rel=icon type=image/png sizes=32x32 href=https://www.serialist.top/hugo/favicon-32x32.png><link rel=apple-touch-icon href=https://www.serialist.top/hugo/apple-touch-icon.png><link rel=mask-icon href=https://www.serialist.top/hugo/safari-pinned-tab.svg><meta name=theme-color content="#2e2e33"><meta name=msapplication-TileColor content="#2e2e33"><link rel=alternate hreflang=en href=https://www.serialist.top/hugo/posts/b68bdea0/><noscript><style>#theme-toggle,.top-link{display:none}</style><style>@media(prefers-color-scheme:dark){:root{--theme:rgb(29, 30, 32);--entry:rgb(46, 46, 51);--primary:rgb(218, 218, 219);--secondary:rgb(155, 156, 157);--tertiary:rgb(65, 66, 68);--content:rgb(196, 196, 197);--code-block-bg:rgb(46, 46, 51);--code-bg:rgb(55, 56, 62);--border:rgb(51, 51, 51);color-scheme:dark}.list{background:var(--theme)}.toc{background:var(--entry)}}</style></noscript><script>localStorage.getItem("pref-theme")==="dark"?document.querySelector("html").dataset.theme="dark":localStorage.getItem("pref-theme")==="light"?document.querySelector("html").dataset.theme="light":window.matchMedia("(prefers-color-scheme: dark)").matches?document.querySelector("html").dataset.theme="dark":document.querySelector("html").dataset.theme="light"</script><meta property="og:url" content="https://www.serialist.top/hugo/posts/b68bdea0/"><meta property="og:site_name" content="Serialist's Blog"><meta property="og:title" content="模、余数、取整"><meta property="og:description" content="模、余数、取整 取整 取模包括很多种。
+floor 向下取整（数学符号：$\lfloor x \rfloor$）
+floor(3.14) = 3 floor(-3.14) = -4 ceil 向上取整（数学符号：$\lceil x \rceil$）
+ceil(3.14) = 4 ceil(-3.14) = -3 round 四舍五入（你会的）
+trunc 截断取整：直接抛弃小数部分
+trunc(3.14) = 3 trunc(-3.14) = -3 模和余数 数论中，求余数（remainder）和取模运算（mod）是完全相同的： $$ remainder = a \mod b = a - b \lfloor \frac ab \rfloor $$ 编程实现应当为：
+a - b * floor(a / b) 但是在编程语言中的实现却不是这样。
+C 语言 math 库的 fmod 函数，实际相当于：
+a - b * trunc(a / b) 另一个 remainder 函数，相当于："><meta property="og:locale" content="zh_cn"><meta property="og:type" content="article"><meta property="article:section" content="posts"><meta property="article:published_time" content="2026-02-06T10:00:00+08:00"><meta property="article:modified_time" content="2026-04-23T10:00:00+08:00"><meta property="article:tag" content="编程语言"><meta name=twitter:card content="summary"><meta name=twitter:title content="模、余数、取整"><meta name=twitter:description content="模、余数、取整 取整 取模包括很多种。
+floor 向下取整（数学符号：$\lfloor x \rfloor$）
+floor(3.14) = 3 floor(-3.14) = -4 ceil 向上取整（数学符号：$\lceil x \rceil$）
+ceil(3.14) = 4 ceil(-3.14) = -3 round 四舍五入（你会的）
+trunc 截断取整：直接抛弃小数部分
+trunc(3.14) = 3 trunc(-3.14) = -3 模和余数 数论中，求余数（remainder）和取模运算（mod）是完全相同的： $$ remainder = a \mod b = a - b \lfloor \frac ab \rfloor $$ 编程实现应当为：
+a - b * floor(a / b) 但是在编程语言中的实现却不是这样。
+C 语言 math 库的 fmod 函数，实际相当于：
+a - b * trunc(a / b) 另一个 remainder 函数，相当于："><script type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Posts","item":"https://www.serialist.top/hugo/posts/"},{"@type":"ListItem","position":2,"name":"模、余数、取整","item":"https://www.serialist.top/hugo/posts/b68bdea0/"}]}</script><script type=application/ld+json>{"@context":"https://schema.org","@type":"BlogPosting","headline":"模、余数、取整","name":"模、余数、取整","description":"模、余数、取整 取整 取模包括很多种。\nfloor 向下取整（数学符号：$\\lfloor x \\rfloor$）\nfloor(3.14) = 3 floor(-3.14) = -4 ceil 向上取整（数学符号：$\\lceil x \\rceil$）\nceil(3.14) = 4 ceil(-3.14) = -3 round 四舍五入（你会的）\ntrunc 截断取整：直接抛弃小数部分\ntrunc(3.14) = 3 trunc(-3.14) = -3 模和余数 数论中，求余数（remainder）和取模运算（mod）是完全相同的： $$ remainder = a \\mod b = a - b \\lfloor \\frac ab \\rfloor $$ 编程实现应当为：\na - b * floor(a / b) 但是在编程语言中的实现却不是这样。\nC 语言 math 库的 fmod 函数，实际相当于：\na - b * trunc(a / b) 另一个 remainder 函数，相当于：\n","keywords":["编程语言"],"articleBody":"模、余数、取整 取整 取模包括很多种。\nfloor 向下取整（数学符号：$\\lfloor x \\rfloor$）\nfloor(3.14) = 3 floor(-3.14) = -4 ceil 向上取整（数学符号：$\\lceil x \\rceil$）\nceil(3.14) = 4 ceil(-3.14) = -3 round 四舍五入（你会的）\ntrunc 截断取整：直接抛弃小数部分\ntrunc(3.14) = 3 trunc(-3.14) = -3 模和余数 数论中，求余数（remainder）和取模运算（mod）是完全相同的： $$ remainder = a \\mod b = a - b \\lfloor \\frac ab \\rfloor $$ 编程实现应当为：\na - b * floor(a / b) 但是在编程语言中的实现却不是这样。\nC 语言 math 库的 fmod 函数，实际相当于：\na - b * trunc(a / b) 另一个 remainder 函数，相当于：\na - b * round(a / b) 其他（？） 其他语言的取模 把任意角（范围无穷）限制在一个周期里（0 到 360），本质就是取模。\n但在 c 语言， -90 度得到了：\nfmod(-90, 360) = -90 在 python 却得到了 270：\n\u003e\u003e -90 % 360 270 而 python 的 math 库实现的 fmod 和 C 语言结果相同：\n\u003e\u003e import math \u003e\u003e math.fmod(-90, 360) -90 实际上，java、javascript 和 C 语言相同，而 python 默认取模、matlab 均是标准定义。\n（我说 python 是对的）\n银行家舍入法 IEEE 754 - HandWiki - 定向四舍五入\n银行家舍入法，统计学和商业上用于减少误差，同样定义在 IEEE 754 中。\n在某个要舍入的位上（四舍六入五成双）：\n此位小于 5 舍去 此位大于 5 进位 若后面位中存在非零，进位 等于 5 且后面位均为 0，则看前一位数字，奇数进位，偶数舍去 C 其他的取整函数 还有 nearbyint 和 rint，它们默认使用银行家舍入。（似乎也可在库中改为其他舍入方式）\n他们的区别仅在于，rint 在发现精度损失时会报错：\nrint(3): round to nearest integer - Linux man page:\nThe rint() functions do the same, but will raise the inexact exception (FE_INEXACT, checkable via fetestexcept(3)) when the result differs in value from the argument.\nC 的 rint 和 round？ round(3) - Linux man page\n均是四舍五入。但是在 0.5、1.5 等半值时（）\nrint 取最近的偶数（银行家舍入）\nrint(0.5) = 0 rint(1.5) = 2 round 取绝对值大的（远离零的）\nround(0.5) = 1 round(-0.5) = -1 IEEE 754 IEEE 标准系列远古力作，定义了浮点数实现标准（太长不看（x））\n","wordCount":"229","inLanguage":"en","datePublished":"2026-02-06T10:00:00+08:00","dateModified":"2026-04-23T10:00:00+08:00","author":{"@type":"Person","name":"Serialist"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.serialist.top/hugo/posts/b68bdea0/"},"publisher":{"@type":"Organization","name":"Serialist's Blog","logo":{"@type":"ImageObject","url":"https://www.serialist.top/hugo/favicon.ico"}}}</script></head><body id=top><header class=header><nav class=header-nav><div class=logo><a href=https://www.serialist.top/hugo/ accesskey=h title="Serialist's Blog (Alt + H)">Serialist's Blog</a><div class=logo-switches><button id=theme-toggle class=theme-toggle accesskey=t title="(Alt + T)" aria-label="Toggle theme">
+<svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+<svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button></div></div><ul id=menu class=menu><li><a href=https://www.serialist.top/hugo/ title=首页><span>首页</span></a></li><li><a href=https://www.serialist.top/hugo/about/ title=关于><span>关于</span></a></li><li><a href=https://www.serialist.top/hugo/tags/ title=标签><span>标签</span></a></li><li><a href=https://www.serialist.top/hugo/categories/ title=分类><span>分类</span></a></li><li><a href=https://www.serialist.top/hugo/archives/ title=归档><span>归档</span></a></li><li><a href=https://www.serialist.top/hugo/search/ title="搜索 (Alt + /)" accesskey=/><span>搜索</span></a></li></ul></nav></header><main class=main><article class=post-single><header class=post-header><nav class=breadcrumbs role=navigation aria-label=Breadcrumb><a href=/hugo/>Home</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg>
+<a href=/hugo/posts/>Posts</a>
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right"><polyline points="9 18 15 12 9 6"/></svg></nav><h1 class="post-title entry-hint-parent">模、余数、取整</h1><div class=post-meta><span title=2026-02-06T10:00:00+08:00>February 6, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>229 words</span>&nbsp;·&nbsp;<span>Serialist</span></div></header><details class=toc><summary accesskey=c title="(Alt + C)"><span class=title>Table of Contents</span></summary><div class=inner><nav id=TableOfContents><ul><li><a href=#取整>取整</a></li><li><a href=#模和余数>模和余数</a></li><li><a href=#其他>其他（？）</a><ul><li><a href=#其他语言的取模>其他语言的取模</a></li><li><a href=#银行家舍入法>银行家舍入法</a></li><li><a href=#c-其他的取整函数>C 其他的取整函数</a></li><li><a href=#c-的-rint-和-round>C 的 rint 和 round？</a></li><li><a href=#ieee-754>IEEE 754</a></li></ul></li></ul></nav></div></details><div class="post-content md-content"><h1 id=模余数取整>模、余数、取整<a hidden class=anchor aria-hidden=true href=#模余数取整>#</a></h1><h2 id=取整>取整<a hidden class=anchor aria-hidden=true href=#取整>#</a></h2><p>取模包括很多种。</p><ul><li><p>floor 向下取整（数学符号：$\lfloor x \rfloor$）</p><pre tabindex=0><code>floor(3.14) = 3
+floor(-3.14) = -4
+</code></pre></li><li><p>ceil 向上取整（数学符号：$\lceil x \rceil$）</p><pre tabindex=0><code>ceil(3.14) = 4
+ceil(-3.14) = -3
+</code></pre></li><li><p>round 四舍五入（你会的）</p></li><li><p>trunc 截断取整：直接抛弃小数部分</p><pre tabindex=0><code>trunc(3.14) = 3
+trunc(-3.14) = -3
+</code></pre></li></ul><h2 id=模和余数>模和余数<a hidden class=anchor aria-hidden=true href=#模和余数>#</a></h2><p>数论中，求余数（remainder）和取模运算（mod）是完全相同的：
+$$
+remainder = a \mod b = a - b \lfloor \frac ab \rfloor
+$$
+编程实现应当为：</p><pre tabindex=0><code>a - b * floor(a / b)
+</code></pre><p>但是在编程语言中的实现却不是这样。</p><p>C 语言 math 库的 fmod 函数，实际相当于：</p><pre tabindex=0><code>a - b * trunc(a / b)
+</code></pre><p>另一个 remainder 函数，相当于：</p><pre tabindex=0><code>a - b * round(a / b)
+</code></pre><h2 id=其他>其他（？）<a hidden class=anchor aria-hidden=true href=#其他>#</a></h2><h3 id=其他语言的取模>其他语言的取模<a hidden class=anchor aria-hidden=true href=#其他语言的取模>#</a></h3><p>把任意角（范围无穷）限制在一个周期里（0 到 360），本质就是取模。</p><p>但在 c 语言， -90 度得到了：</p><pre tabindex=0><code>fmod(-90, 360) = -90
+</code></pre><p>在 python 却得到了 270：</p><pre tabindex=0><code>&gt;&gt; -90 % 360
+270
+</code></pre><p>而 python 的 math 库实现的 fmod 和 C 语言结果相同：</p><pre tabindex=0><code>&gt;&gt; import math
+&gt;&gt; math.fmod(-90, 360)
+-90
+</code></pre><p>实际上，java、javascript 和 C 语言相同，而 python 默认取模、matlab 均是标准定义。</p><p>（<del>我说 python 是对的</del>）</p><h3 id=银行家舍入法>银行家舍入法<a hidden class=anchor aria-hidden=true href=#银行家舍入法>#</a></h3><blockquote><p><a href=https://handwiki.org/wiki/IEEE_754#Roundings_to_nearest>IEEE 754 - HandWiki - 定向四舍五入</a></p></blockquote><p>银行家舍入法，统计学和商业上用于减少误差，同样定义在 IEEE 754 中。</p><p>在某个要舍入的位上（四舍六入五成双）：</p><ol><li>此位小于 5 舍去</li><li>此位大于 5 进位</li><li>若后面位中存在非零，进位</li><li>等于 5 且后面位均为 0，则看前一位数字，奇数进位，偶数舍去</li></ol><h3 id=c-其他的取整函数>C 其他的取整函数<a hidden class=anchor aria-hidden=true href=#c-其他的取整函数>#</a></h3><p>还有 nearbyint 和 rint，它们默认使用银行家舍入。（似乎也可在库中改为其他舍入方式）</p><p>他们的区别仅在于，rint 在发现精度损失时会报错：</p><blockquote><p><a href=https://linux.die.net/man/3/rint>rint(3): round to nearest integer - Linux man page</a>:</p><p>The <strong>rint</strong>() functions do the same, but will raise the <em>inexact</em> exception (<strong>FE_INEXACT</strong>, checkable via <strong><a href=https://linux.die.net/man/3/fetestexcept>fetestexcept</a></strong>(3)) when the result differs in value from the argument.</p></blockquote><h3 id=c-的-rint-和-round>C 的 rint 和 round？<a hidden class=anchor aria-hidden=true href=#c-的-rint-和-round>#</a></h3><blockquote><p><a href=https://linux.die.net/man/3/round>round(3) - Linux man page</a></p></blockquote><p>均是四舍五入。但是在 0.5、1.5 等半值时（）</p><ul><li><p>rint 取最近的偶数（银行家舍入）</p><pre tabindex=0><code>rint(0.5) = 0
+rint(1.5) = 2
+</code></pre></li><li><p>round 取绝对值大的（远离零的）</p><pre tabindex=0><code>round(0.5) = 1
+round(-0.5) = -1
+</code></pre></li></ul><h3 id=ieee-754>IEEE 754<a hidden class=anchor aria-hidden=true href=#ieee-754>#</a></h3><p>IEEE 标准系列远古力作，定义了浮点数实现标准（太长不看（x））</p></div><footer class=post-footer><ul class=post-tags><li><a href=https://www.serialist.top/hugo/tags/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80/>编程语言</a></li></ul><nav class=paginav><a class=prev href=https://www.serialist.top/hugo/posts/3deea09a/><span class=title>« Prev</span>
+<span>PID 控制器 - 1</span>
+</a><a class=next href=https://www.serialist.top/hugo/posts/bc94e4fe/><span class=title>Next »</span>
+<span>RM 开源资料汇总</span></a></nav></footer></article></main><footer class=footer><span>&copy; 2026 <a href=https://www.serialist.top/hugo/>Serialist's Blog</a></span> ·
+<span>Powered by
+<a href="https://gohugo.io/?utm_source=papermod" rel=noopener target=_blank>Hugo</a> &
+<a href=https://github.com/adityatelange/hugo-PaperMod/ rel=noopener target=_blank>PaperMod</a></span></footer><a href=#top id=top-link class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey=g><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up"><polyline points="17 11 12 6 7 11"/><polyline points="17 18 12 13 7 18"/></svg>
+</a><script>let menu=document.getElementById("menu");if(menu){const e=localStorage.getItem("menu-scroll-position");e&&(menu.scrollLeft=parseInt(e,10));let t;menu.addEventListener("scroll",function(){clearTimeout(t),t=setTimeout(function(){localStorage.setItem("menu-scroll-position",menu.scrollLeft)},150)},{passive:!0})}document.querySelectorAll('a[href^="#"]').forEach(e=>{e.addEventListener("click",function(e){e.preventDefault();var n=this.getAttribute("href").substr(1);const t=document.querySelector(`[id='${decodeURIComponent(n)}']`);window.matchMedia("(prefers-reduced-motion: reduce)").matches?t.scrollIntoView():t.scrollIntoView({behavior:"smooth"}),t.tabIndex<0&&!t.hasAttribute("tabindex")&&t.setAttribute("tabindex","-1"),t.focus({preventScroll:!0}),n==="top"?history.replaceState(null,null," "):history.pushState(null,null,`#${n}`)})})</script><script>var toplink=document.getElementById("top-link"),scrollTicking=!1;window.addEventListener("scroll",function(){if(scrollTicking)return;scrollTicking=!0,requestAnimationFrame(function(){const e=window.innerHeight,t=document.body.scrollTop>e||document.documentElement.scrollTop>e;toplink.classList.toggle("hidden",!t),scrollTicking=!1})},{passive:!0})</script><script>document.getElementById("theme-toggle").addEventListener("click",()=>{const e=document.querySelector("html");e.dataset.theme==="dark"?(e.dataset.theme="light",localStorage.setItem("pref-theme","light")):(e.dataset.theme="dark",localStorage.setItem("pref-theme","dark"))})</script><script>document.querySelectorAll("pre > code").forEach(e=>{const n=e.parentNode.parentNode,t=document.createElement("button");t.classList.add("copy-code"),t.innerHTML="copy";function s(){t.innerHTML="copied!",setTimeout(()=>{t.innerHTML="copy"},2e3)}t.addEventListener("click",t=>{if("clipboard"in navigator){navigator.clipboard.writeText(e.textContent),s();return}const n=document.createRange();n.selectNodeContents(e);const o=window.getSelection();o.removeAllRanges(),o.addRange(n);try{document.execCommand("copy"),s()}catch{}o.removeRange(n)}),n.classList.contains("highlight")?n.appendChild(t):n.parentNode.firstChild==n||(e.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName=="TABLE"?e.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(t):e.parentNode.appendChild(t))})</script></body></html>

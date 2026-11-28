@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>工程规范 on Serialist's Blog</title><link>https://www.serialist.top/hugo/tags/%E5%B7%A5%E7%A8%8B%E8%A7%84%E8%8C%83/</link><description>Recent content in 工程规范 on Serialist's Blog</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Mon, 06 Apr 2026 10:00:00 +0800</lastBuildDate><atom:link href="https://www.serialist.top/hugo/tags/%E5%B7%A5%E7%A8%8B%E8%A7%84%E8%8C%83/index.xml" rel="self" type="application/rss+xml"/><item><title>更新日志（Change Log）指南</title><link>https://www.serialist.top/hugo/posts/1c36e554/</link><pubDate>Sat, 18 Oct 2025 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/1c36e554/</guid><description>&lt;h1 id="更新日志change-log指南"&gt;更新日志（Change Log）指南&lt;/h1&gt;
+&lt;p&gt;迭代和团队开发中，为了让代码改动更加显而易见，一般需要在项目文件下添加一个更新日志。&lt;/p&gt;
+&lt;p&gt;更新日志，防止你的版本们变得疯狂。否则，我们可能要去再痛苦的读代码，这是一件成本很大的事。&lt;/p&gt;
+&lt;p&gt;你每一次改动后的更新日志，是对其他人是友善，也是对自己的谅解。&lt;/p&gt;
+&lt;h2 id="是什么"&gt;是什么&lt;/h2&gt;
+&lt;p&gt;用来记录你对代码的改动。&lt;/p&gt;
+&lt;h2 id="规范"&gt;规范&lt;/h2&gt;
+&lt;blockquote&gt;
+&lt;p&gt;在一些 git 工具中，可以使用 commit 的 log 信息生成 Change Log。 如果你使用这些 git 工具，可能会存在一些不同的规范标准，目的是为了让程序好处理。&lt;/p&gt;
+&lt;p&gt;作为面向人类的帮助文件，更新日志实际上没有一定的规范，让人能看懂就行。规范只是约定成俗和经验。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h3 id="放在"&gt;放在&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;项目文件的最外面的文件夹里&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="名字"&gt;名字&lt;/h3&gt;
+&lt;p&gt;一般是下面几种，都行&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;CHANGELOG.md&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;CHANGELOG&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;CHANGELOG.txt&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="语法"&gt;语法&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;markdown&lt;/li&gt;
+&lt;li&gt;只能 markdown&lt;/li&gt;
+&lt;li&gt;最好不用别的，markdown 还是太权威了&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="形式"&gt;形式&lt;/h3&gt;
+&lt;p&gt;默认可以用中文，国际场景下要用英文&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-markdown" data-lang="markdown"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;# Change Log
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;## version (date)
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;### type
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;-&lt;/span&gt; item
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;-&lt;/span&gt; item
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;## version (date)
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;### type
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;-&lt;/span&gt; item
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;-&lt;/span&gt; item
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;### type
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;-&lt;/span&gt; item
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;-&lt;/span&gt; item
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h4 id="标题"&gt;标题&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Change Log&lt;/li&gt;
+&lt;li&gt;更新日志&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="版本"&gt;版本&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;按照版本号规范&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="日期"&gt;日期&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;*（good）*2025-10-18&lt;/li&gt;
+&lt;li&gt;*（bad）*2025.10.18，2025/10/18，18-10-2025&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="type-类型"&gt;type 类型&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;新增（Features）：新增功能。&lt;/li&gt;
+&lt;li&gt;修复（Fixed）：修复 bug。&lt;/li&gt;
+&lt;li&gt;变更（Changed）：对于某些已存在功能所发生的逻辑变化。&lt;/li&gt;
+&lt;li&gt;优化（Refactored）：性能或结构上的优化，并未带来功能的逻辑变化。&lt;/li&gt;
+&lt;li&gt;即将删除（Deprecated）：不建议使用 or 在以后的版本中即将删除的功能。&lt;/li&gt;
+&lt;li&gt;删除（Removed）：已删除的功能&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;很接近 GIT commit 的格式，但其实略有不同：&lt;/p&gt;</description></item><item><title>版本号</title><link>https://www.serialist.top/hugo/posts/b681fd0b/</link><pubDate>Sat, 16 Aug 2025 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/b681fd0b/</guid><description>&lt;h1 id="版本号"&gt;版本号&lt;/h1&gt;
+&lt;p&gt;版本号一般形如：&lt;code&gt;v1.2.3.20260101_alpha&lt;/code&gt;，它包括：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;前缀 vversion 版本的缩写。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;主版本号（v&lt;strong&gt;2&lt;/strong&gt;.1.3.20250412_alpha）&lt;/p&gt;
+&lt;p&gt;当功能模块有较大的变动，比如增加模块或是整体架构发生变化。此版本号由项目经理决定是否修改。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;副版本号（v2.&lt;strong&gt;1&lt;/strong&gt;.3.20250412_alpha）&lt;/p&gt;
+&lt;p&gt;当功能有一定的增加或变化，比如增加了对权限控制、增加自定义视图等功能。此版本号由项目经理决定是否修改。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;修订版本号（v2.1.&lt;strong&gt;3&lt;/strong&gt;.20250412_alpha）&lt;/p&gt;
+&lt;p&gt;般是 bug 修复或是一些小的变动，要经常发布修订版，时间间隔不限，修复一个严重的 bug 即可发布一个修订版。此版本号由项目经理决定是否修改。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;日期版本号（v2.1.3.&lt;strong&gt;20250412&lt;/strong&gt;_alpha）&lt;/p&gt;
+&lt;p&gt;用于记录修改项目的当前日期，每天对项目的修改都需要更改日期版本号。此版本号由开发人员决定是否修改。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;希腊字母版本号（v2.1.3.20250412_&lt;strong&gt;alpha&lt;/strong&gt;）&lt;/p&gt;
+&lt;p&gt;希腊字母版本号包括很多，常见的有：base、alpha、beta 、RC 、 release。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;base&lt;/p&gt;
+&lt;p&gt;基础框架版本。通常包括所有功能，但没有完整实现，只是做为整体的基础架构。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;alpha&lt;/p&gt;
+&lt;p&gt;内测版本，初级版本。此阶段以实现功能为主，通常只在开发者内部交流。该版本软件 bug 一般较多，是测试版。&lt;/p&gt;
+&lt;p&gt;测试人员提交 bug 经开发人员修改，发布给测试人员，此时可标注 alpha 版。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;beta&lt;/p&gt;
+&lt;p&gt;公测版本。该版本消除了严重错误，但还需要多次测试来进一步消除。&lt;/p&gt;
+&lt;p&gt;修改 bug 经测试人员确认发布到公网上，此时可标注 beta 版。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;RC&lt;/p&gt;
+&lt;p&gt;RC 是 release candidate 的缩写，是“发布候选版”。该版本已经相当成熟，基本不存在导致错误的 bug，与发行的正式版本相差无几。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;release&lt;/p&gt;
+&lt;p&gt;发行版，是“最终版本”。在一系列测试后，终归有一个正式版本，是最终交付用户的版本。有时也称标准版。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;原文链接：https://blog.csdn.net/qq_29974981/article/details/121008029&lt;/p&gt;</description></item></channel></rss>

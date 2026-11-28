@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>控制理论 on Serialist's Blog</title><link>https://www.serialist.top/hugo/tags/%E6%8E%A7%E5%88%B6%E7%90%86%E8%AE%BA/</link><description>Recent content in 控制理论 on Serialist's Blog</description><generator>Hugo</generator><language>zh-cn</language><lastBuildDate>Sun, 23 Aug 2026 10:00:00 +0800</lastBuildDate><atom:link href="https://www.serialist.top/hugo/tags/%E6%8E%A7%E5%88%B6%E7%90%86%E8%AE%BA/index.xml" rel="self" type="application/rss+xml"/><item><title>PID 控制器 - 1</title><link>https://www.serialist.top/hugo/posts/3deea09a/</link><pubDate>Fri, 13 Mar 2026 10:00:00 +0800</pubDate><guid>https://www.serialist.top/hugo/posts/3deea09a/</guid><description>&lt;h1 id="pid-控制器---1"&gt;PID 控制器 - 1&lt;/h1&gt;
+&lt;p&gt;PID，比例-微分-积分控制，是大部分控制人的第一课。&lt;/p&gt;
+&lt;p&gt;从 PID 开始，“电控” 不再只是电子电路、寄存器和代码，而是建立在此基础上的控制，成为真正的电&lt;strong&gt;控&lt;/strong&gt;。&lt;/p&gt;
+&lt;p&gt;通过 PID 控制算法，你可以很容易的控制电机旋转、平衡车等许多以前难以控制的系统。&lt;/p&gt;
+&lt;h2 id="控制是什么"&gt;控制是什么&lt;/h2&gt;
+&lt;p&gt;控制就是通过某种方法，让系统达到目标状态。&lt;/p&gt;
+&lt;h3 id="系统和状态"&gt;系统和状态&lt;/h3&gt;
+&lt;p&gt;如果我们控制一个平衡车，就可以把它叫做一个系统，它是我们控制的对象。&lt;/p&gt;
+&lt;p&gt;系统本质就是一个函数：输入一个量，然后得到下一刻状态
+$$
+u = \begin{pmatrix} 电机力矩 \end{pmatrix} \
+x = \begin{pmatrix} 倾角 \ 倾角角速度 \ 位移 \ 速度 \end{pmatrix} \
+x_t, u_t \overset{f}{\rightarrow}x_{t+1}
+$$&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;实际状态转移方程，应该写为$\dot x = f(x,u)$，不过为了方便可以理解为这种时间的递推关系&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;u 叫控制量，x 叫状态变量，f 就是这个平衡车系统。&lt;/p&gt;
+&lt;p&gt;通过力学和运动学建模，函数 f 是可以写出来的，但大多数时候它都相当复杂。&lt;/p&gt;
+&lt;h3 id="开环和闭环"&gt;开环和闭环&lt;/h3&gt;
+&lt;p&gt;通过某种规律直接控制，而不去检查到底有没有达到目标，这是开环控制：&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code class="language-mermaid" data-lang="mermaid"&gt;graph LR
+input((输入)) --目标值（target）--&amp;gt; controller[控制器]
+controller --控制量（u）--&amp;gt; actuator[执行器]
+actuator --力、力矩等--&amp;gt; system[被控制的系统]
+system --&amp;gt; y((系统状态))
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;检查了当前状态和目标的差距，再根据这个差距去控制，这是闭环控制：&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code class="language-mermaid" data-lang="mermaid"&gt;graph LR
+input((输入)) --目标值（target）--&amp;gt; controller[控制器]
+controller --控制量（u）--&amp;gt; actuator[执行器]
+actuator --力、力矩等--&amp;gt; system[被控制的系统]
+system --&amp;gt; y((系统状态))
+system --&amp;gt; sensor[传感器]
+sensor --测量值（measrue）--&amp;gt; controller
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;开环大部分情况都不一定能达到目标，而闭环通过了解还差多少，可以更逼近目标。&lt;/p&gt;</description></item></channel></rss>

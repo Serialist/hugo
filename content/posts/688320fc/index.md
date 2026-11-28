@@ -1,0 +1,42 @@
+---
+title: "使用 ffmpeg 简单压缩视频"
+date: 2026-04-30T10:00:00+08:00
+lastmod: 2026-04-30T10:00:00+08:00
+draft: false
+categories: ["工具与技巧"]
+tags: ["工具与技巧"]
+---
+# 使用 ffmpeg 简单压缩视频
+
+ffmpeg是一个相当优秀的、开源的、音频视频图片处理框架。
+
+> 因为英语课需要做presentation并拍视频但是手机默认画质高导致视频太大上无法上传学校课程平台网站所以顺便了解了ffmpeg其实还是很好用的。
+
+## 使用参数说明
+
+ffmpeg 用命令行执行，如：
+
+`ffmpeg -i input.mp4 -c:v libx265 -preset fast -b:v 2500k -c:a aac -b:a 128k output.mp4`
+
+`-i`后加输入文件`input.mp4`，命令最后加输出文件`output.mp4`，中间的是指令：
+
+## 指令含义
+
+- `-c:v libx265`，等同于`-vcodec libx265`
+
+	c是codec编码器，v是video视频。指输出视频编码器 H.265/HEVC 编码器
+
+- `-preset fast`，设置编码速度
+	fast 是一个折中的选择，你可以根据需求选择 ultrafast, medium, slow 等
+
+- `-b:v 2500k`，等同于`-vbitrate`
+
+	b是bitrate波特率，指输出视频比特率为 2500 kbps
+
+- `-c:a aac`，即`-acodec`
+
+	变音频编码为 AAC 格式
+
+- `-b:a 128k`，即`-abitrate`
+
+	设置音频比特率为 128 kbps

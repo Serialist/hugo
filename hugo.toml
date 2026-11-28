@@ -76,3 +76,8 @@ theme = "PaperMod"
     name = "搜索"
     url = "/search/"
     weight = 60
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

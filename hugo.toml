@@ -1,4 +1,4 @@
-baseURL = "https://serialist.github.io/hugo/"
+baseURL = "https://www.serialist.top/hugo/"
 languageCode = "zh-cn"
 title = "Serialist's Blog"
 theme = "PaperMod"
